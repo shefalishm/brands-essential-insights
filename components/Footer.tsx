@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer>
+    <footer data-cta="footer">
       <div className="shell footer-bottom">
         <a className="footer-logo" href={site.wixUrl} aria-label="Brands Essential main website"><Image src="/brands-essential-logo.png" alt="Brands Essential" width={569} height={640} /></a>
         <div className="footer-links">

@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
-import { getAllArticles, getArticle } from "@/lib/content";
+import { getAllArticles, getArticle, getRelatedArticles } from "@/lib/content";
 import { sectionSlug, site } from "@/lib/site";
 import { ArticleCard } from "@/components/ArticleCard";
 import { getEditorialExpansion } from "@/lib/editorial-depth";
@@ -43,7 +43,7 @@ export default async function ArticlePage({ params }: Props) {
   if (!article) notFound();
   const toolCategory = article.toolCategory ? findToolCategory(article.toolCategory) : undefined;
   const isTools = article.section === "Marketing Tools & Tips";
-  const related = getAllArticles().filter(({ slug, section }) => slug !== article.slug && section === article.section).slice(0, 3);
+  const related = getRelatedArticles(article);
   const graph: Record<string, unknown>[] = [
     { "@type": "Article", headline: article.title, description: article.description, image: `${site.url}${article.image}`, datePublished: article.date, dateModified: article.updated ?? article.date, mainEntityOfPage: `${site.url}/insights/${article.slug}`, articleSection: article.section, author: { "@type": "Organization", name: "Brands Essential", url: site.wixUrl }, publisher: { "@type": "Organization", name: "Brands Essential", url: site.wixUrl } },
     { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Insights", item: site.url }, { "@type": "ListItem", position: 2, name: article.section, item: `${site.url}/${sectionSlug(article.section)}` }, ...(toolCategory ? [{ "@type": "ListItem", position: 3, name: toolCategory.name, item: `${site.url}/marketing-tools/${toolCategory.slug}` }] : []), { "@type": "ListItem", position: toolCategory ? 4 : 3, name: article.title, item: `${site.url}/insights/${article.slug}` }] },
@@ -96,7 +96,7 @@ export default async function ArticlePage({ params }: Props) {
       <div className="prose">
         <MDXRemote source={`${article.body}\n${getEditorialExpansion(article)}`} />
       {article.faqs?.length ? <section className="faq-section"><p className="section-label">Frequently asked questions</p><h2>Questions, answered</h2>{article.faqs.map(({ question, answer }) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><p>{answer}</p></details>)}</section> : null}
-      <section className="article-cta"><span>{isTools ? "Need a clearer marketing workflow?" : "Need a website that earns attention and enquiries?"}</span><h2>{isTools ? "Choose tools that fit the work, not the other way around." : "Turn your expertise into a site people, and search systems, understand."}</h2><p>{isTools ? "Discuss your website, marketing and automation needs with Brands Essential. Start with your workflow and budget, then agree the scope." : "Brands Essential combines website strategy, design, development, SEO and answer-engine readiness into one focused build."}</p><div><a className="button button-light" href={`${site.wixUrl}/contact`}>{isTools ? "Discuss your marketing setup" : "Discuss your website"} <span>↗</span></a><a href={`mailto:${site.email}?subject=Website%20project%20enquiry`}>Email us directly</a></div></section>
+      <section className="article-cta" data-cta="article-end"><span>{isTools ? "Need a clearer marketing workflow?" : "Planning your next step?"}</span><h2>{article.cta?.title ?? (isTools ? "Build a marketing workflow your team can maintain." : "Build a website around your customers and budget.")}</h2><p>{article.cta?.description ?? "Tell Brands Essential what you need, what is already working and the budget you can sustain. Agree a useful first phase and the responsibilities before adding more."}</p><div><a className="button button-light" href={`${site.wixUrl}/contact`}>{article.cta?.label ?? (isTools ? "Discuss your marketing setup" : "Discuss your website")} <span aria-hidden="true">↗</span></a><a href={`mailto:${site.email}?subject=Website%20project%20enquiry`}>Email us directly</a></div></section>
       </div>
     </div>
     <section className="shell related-section"><div className="article-end"><p>Keep exploring</p><Link href={`/${sectionSlug(article.section)}`}>More {article.section} <span>↗</span></Link></div><div className="card-grid">{related.map((item) => <ArticleCard key={item.slug} article={item} />)}</div></section>

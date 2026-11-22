@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 export function Header() {
   return (
-    <header className="site-header">
+    <header className="site-header" data-cta="header">
       <div className="shell header-main">
         <Link className="brand-logo" href={site.wixUrl} aria-label="Brands Essential main website">
           <Image src="/brands-essential-logo.png" alt="Brands Essential" width={569} height={640} priority />

@@ -46,6 +46,15 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="shell reading-paths" aria-labelledby="reading-paths-title">
+        <p className="section-label">Start with your next decision</p><h2 id="reading-paths-title">A practical place to begin.</h2>
+        <div>
+          <article><h3>Plan a website</h3><p>Choose the first release, compare platforms and make the quote clear.</p><Link href="/insights/website-project-planner">Website costs and quote worksheet ↗</Link><Link href="/insights/wix-vs-squarespace-small-business">Wix or Squarespace? ↗</Link><Link href="/insights/restaurant-cafe-website-design-marketing">A website for a cafe or restaurant ↗</Link></article>
+          <article><h3>Choose your tools</h3><p>Compare the real allowances and the work you need to complete.</p><Link href="/insights/mailchimp-vs-brevo-vs-kit">Compare email tools ↗</Link><Link href="/insights/semrush-vs-ahrefs-vs-se-ranking">Compare SEO research tools ↗</Link><Link href="/insights/buffer-vs-hootsuite-vs-later">Compare social scheduling tools ↗</Link></article>
+          <article><h3>Make marketing manageable</h3><p>Give your plan an owner, a useful brief and a measurable next step.</p><Link href="/insights/campaign-brief-template">Download the campaign brief ↗</Link><Link href="/insights/from-fragmented-to-focused">Build a focused marketing plan ↗</Link><Link href="/insights/ga4-lead-tracking-small-business">Measure genuine enquiries ↗</Link></article>
+        </div>
+      </section>
+
       <section className="contact-panel"><div className="shell contact-panel-inner"><p className="section-label">Ready to grow?</p><h2>Build a website and marketing system that earns attention, trust and enquiries.</h2><a className="button button-light" href={`${site.wixUrl}/contact`}>Contact us <span aria-hidden="true">↗</span></a></div></section>
     </>
   );

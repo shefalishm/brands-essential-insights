@@ -21,6 +21,8 @@ export type Article = {
   eyebrow?: string;
   image: string;
   imageAlt: string;
+  relatedSlugs?: string[];
+  cta?: { title: string; description: string; label: string };
   faqs?: { question: string; answer: string }[];
   body: string;
 };
@@ -46,3 +48,13 @@ export const getArticle = cache((slug: string) => getAllArticles().find((article
 
 export const getArticlesBySection = (section: Section) =>
   getAllArticles().filter((article) => article.section === section);
+
+export function getRelatedArticles(article: Article) {
+  const all = getAllArticles().filter(({ slug }) => slug !== article.slug);
+  const curated = (article.relatedSlugs ?? []).flatMap((slug) => {
+    const match = all.find((candidate) => candidate.slug === slug);
+    return match ? [match] : [];
+  });
+  const candidates = [...curated, ...all.filter((candidate) => article.toolCategory && candidate.toolCategory === article.toolCategory), ...all.filter(({ section }) => section === article.section)];
+  return candidates.filter((candidate, index) => candidates.findIndex(({ slug }) => slug === candidate.slug) === index).slice(0, 3);
+}

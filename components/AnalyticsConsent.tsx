@@ -3,9 +3,8 @@
 import Script from "next/script";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { analyticsReferrer, analyticsStorageKey, analyticsUrl, isAnalyticsHost, measurementId } from "@/lib/analytics";
 
-const measurementId = "G-HX714HW1PT";
-const storageKey = "be-analytics-consent-v1";
 type Choice = "accepted" | "declined";
 type AnalyticsWindow = Window & {
   dataLayer?: unknown[];
@@ -14,10 +13,6 @@ type AnalyticsWindow = Window & {
 };
 
 function analyticsWindow() { return window as AnalyticsWindow; }
-function cleanUrl(value: string) {
-  try { const url = new URL(value); return url.origin + url.pathname; }
-  catch { return ""; }
-}
 
 export function AnalyticsConsent() {
   const pathname = usePathname();
@@ -25,10 +20,11 @@ export function AnalyticsConsent() {
   const [open, setOpen] = useState(false);
   const initialized = useRef(false);
   const lastPage = useRef<string | null>(null);
+  const previousPage = useRef<string | null>(null);
 
   useEffect(() => {
     let saved: string | null = null;
-    try { saved = localStorage.getItem(storageKey); } catch { /* Keep consent optional if storage is unavailable. */ }
+    try { saved = localStorage.getItem(analyticsStorageKey); } catch { /* Keep consent optional if storage is unavailable. */ }
     // Read browser-only persisted consent after hydration, never during server rendering.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     if (saved === "accepted" || saved === "declined") setChoice(saved);
@@ -36,8 +32,10 @@ export function AnalyticsConsent() {
   }, []);
 
   useEffect(() => {
-    if (choice !== "accepted") return;
+    if (choice !== "accepted" || !isAnalyticsHost(window.location.hostname)) return;
     const target = analyticsWindow();
+    const pageLocation = analyticsUrl(window.location.href, true);
+    const pageReferrer = previousPage.current ?? analyticsReferrer(document.referrer);
     target["ga-disable-G-HX714HW1PT"] = false;
     target.dataLayer = target.dataLayer || [];
     target.gtag = target.gtag || function (...args: unknown[]) {
@@ -55,17 +53,18 @@ export function AnalyticsConsent() {
       target.gtag("config", measurementId, {
         send_page_view: false, allow_google_signals: false,
         allow_ad_personalization_signals: false,
-        page_location: cleanUrl(window.location.href), page_referrer: cleanUrl(document.referrer),
+        page_location: pageLocation, page_referrer: pageReferrer,
       });
       initialized.current = true;
     } else target.gtag("consent", "update", { analytics_storage: "granted" });
     if (lastPage.current !== pathname) {
       target.gtag("event", "page_view", {
-        send_to: measurementId, page_location: window.location.origin + pathname,
-        page_referrer: cleanUrl(document.referrer), page_title: document.title,
+        send_to: measurementId, page_location: pageLocation,
+        page_referrer: pageReferrer, page_title: document.title,
         site_area: "insights",
       });
       lastPage.current = pathname;
+      previousPage.current = analyticsUrl(window.location.href);
     }
     const contactClick = (event: MouseEvent) => {
       const anchor = event.target instanceof Element ? event.target.closest("a") : null;
@@ -74,13 +73,14 @@ export function AnalyticsConsent() {
       if (url.hostname === "www.brands-essential.com" && url.pathname.replace(/\/$/, "") === "/contact") {
         target.gtag?.("event", "contact_click", {
           send_to: measurementId, site_area: "insights", page_path: pathname,
-          page_location: window.location.origin + pathname,
-          page_referrer: cleanUrl(document.referrer),
+          page_location: pageLocation, page_referrer: pageReferrer,
+          link_url: url.origin + url.pathname,
+          cta_location: anchor.closest("[data-cta]")?.getAttribute("data-cta") ?? "inline",
         });
       }
     };
-    document.addEventListener("click", contactClick);
-    return () => document.removeEventListener("click", contactClick);
+    document.addEventListener("click", contactClick, true);
+    return () => document.removeEventListener("click", contactClick, true);
   }, [choice, pathname]);
 
   function choose(next: Choice) {
@@ -89,6 +89,7 @@ export function AnalyticsConsent() {
       target["ga-disable-G-HX714HW1PT"] = true;
       target.gtag?.("consent", "update", { analytics_storage: "denied" });
       lastPage.current = null;
+      previousPage.current = null;
       for (const entry of document.cookie.split(";")) {
         const name = entry.split("=")[0].trim();
         if (name === "_ga" || name.startsWith("_ga_")) {
@@ -98,13 +99,13 @@ export function AnalyticsConsent() {
         }
       }
     }
-    try { localStorage.setItem(storageKey, next); } catch { /* This visit still respects the choice. */ }
+    try { localStorage.setItem(analyticsStorageKey, next); } catch { /* This visit still respects the choice. */ }
     setChoice(next);
     setOpen(false);
   }
 
   return <>
-    {choice === "accepted" && <Script id="brands-essential-analytics" src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`} strategy="afterInteractive" />}
+    {choice === "accepted" && typeof window !== "undefined" && isAnalyticsHost(window.location.hostname) && <Script id="brands-essential-analytics" src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`} strategy="afterInteractive" />}
     <button className="cookie-settings" type="button" onClick={() => setOpen(true)}>Cookie settings</button>
     {open && <section className="analytics-consent" role="region" aria-label="Analytics cookie preferences">
       <div><strong>Optional analytics cookies</strong><p>Allow Google Analytics to help us understand visits and improve Insights. You can decline and keep browsing, or change your choice in Cookie settings. <a href="https://www.brands-essential.com/privacy-policy">Privacy policy</a>.</p></div>

@@ -230,3 +230,12 @@ footer { color:white; background:var(--black); }
   .footer-links { flex-wrap:wrap; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .ticker span { animation:none; } }
+.reading-paths { padding-top:64px; padding-bottom:64px; }
+.reading-paths > h2 { margin:14px 0 30px; font-size:clamp(32px,4vw,48px); font-weight:400; letter-spacing:-.03em; }
+.reading-paths > div { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+.reading-paths article { padding:26px; border:1px solid #d7dbe2; border-radius:8px; }
+.reading-paths h3 { margin:0 0 12px; font-size:24px; font-weight:400; }
+.reading-paths p { font-size:15px; line-height:1.65; }
+.reading-paths a { display:block; padding:11px 0; border-bottom:1px solid #d7dbe2; font-size:14px; line-height:1.5; text-underline-offset:4px; }
+.reading-paths a:focus-visible { outline:2px solid var(--ink); outline-offset:4px; }
+@media(max-width:700px) { .reading-paths > div { grid-template-columns:1fr; }.reading-paths { padding-top:44px; padding-bottom:44px; } }
