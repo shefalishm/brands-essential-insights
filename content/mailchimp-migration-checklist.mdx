@@ -1,0 +1,160 @@
+---
+title: "Mailchimp Migration Checklist: Moving to Brevo or Kit"
+description: "Plan a Mailchimp migration to Brevo or Kit: backups, subscription status, field mapping, forms, automations, testing and a controlled website handover."
+section: "Marketing Strategy"
+keywords: ["Mailchimp migration checklist", "move Mailchimp to Brevo", "migrate Mailchimp to Kit", "email marketing migration"]
+imageAlt: "Fictional business owner organising newsletter designs at a lilac desk in warm afternoon light"
+relatedSlugs: ["mailchimp-vs-brevo-vs-kit", "campaign-brief-template", "ga4-lead-tracking-small-business"]
+cta: {"title": "Plan the email system around your website.", "description": "Bring your signup forms, current journeys and available budget. Agree a practical migration scope, content responsibilities and transition checks before switching.", "label": "Discuss your email migration"}
+faqs: [{"question": "What should we move when leaving Mailchimp?", "answer": "Inventory contacts and statuses, forms, messages, templates, relevant reports, hosted resources and integrations. Decide what the replacement needs to retain. A contacts upload alone does not recreate the whole journey."}, {"question": "Can unsubscribed contacts become subscribers in the new tool?", "answer": "Do not treat a migration as permission to resubscribe people. Preserve preferences and review how the destination represents suppression and subscription status. Resolve uncertain records before live sending."}, {"question": "Can a Kit import start an email sequence?", "answer": "Kit documents that importing into a sequence can start its emails according to the sequence settings and exclusions. Review automation entry points and test authorised records before importing the wider audience."}, {"question": "Should we cancel Mailchimp immediately after importing?", "answer": "Wait until the agreed replacement journeys are verified, relevant records are retained and old hosted links are accounted for. Confirm current cancellation and data-access terms directly with the provider."}, {"question": "Does moving to Brevo or Kit guarantee better deliverability?", "answer": "No. This guide does not benchmark deliverability or predict results. Evaluate the selected provider, sender arrangement, audience permission, message and operating process for your actual requirements."}, {"question": "Can Brands Essential help with the website forms as well?", "answer": "Discuss the current forms, destination shortlist and budget with Brands Essential. Scope the website changes, copy, transition checks and ongoing responsibilities together rather than treating the import as the entire project."}]
+date: "2026-12-01"
+standalone: true
+image: "/images/articles/mailchimp-migration-checklist.webp"
+---
+
+## How do you move from Mailchimp without losing the customer journey?
+
+Treat a Mailchimp migration as a change to a working marketing system, not just a contact-file upload. Back up the account, preserve subscription status, map the data, rebuild the required forms and messages, test with authorised records, and agree a controlled switch. Cancel the old arrangement only after the replacement has been checked and the business has retained what it needs.
+
+This guide is for a small team evaluating a move to Brevo, Kit or another provider. Official export and import documentation was checked on December 1, 2026. The workflow is original planning guidance, not a report of a completed client migration. It does not promise lower costs, better deliverability or a particular conversion result.
+
+If you have not chosen a destination, start with [Mailchimp vs Brevo vs Kit](/insights/mailchimp-vs-brevo-vs-kit). That comparison helps define requirements. This article explains how to plan the transition after the requirements are clear.
+
+## Decide whether migration is the right project
+
+Write down the problem you expect a move to solve. It may be an unsuitable billing model, an automation requirement, a difficult handover or unnecessary complexity. Describe the current task and the desired behaviour. “The tool is expensive” is not enough until you know what the replacement must include.
+
+Compare the whole operating cost: subscription, contact preparation, form replacement, template work, integration review, training and ongoing ownership. A smaller advertised monthly amount may exclude a feature the business depends on. Request the relevant current quote rather than transferring an old price from a comparison article into a purchase decision.
+
+Consider whether a configuration change could solve the problem in the existing system. An unclear signup promise, unmaintained audience or neglected email calendar may follow you to the next provider. Migration is useful when it serves a defined requirement, not when it merely gives the team a new interface.
+
+Put a business owner in charge of the decision. A developer can move fields and a writer can rebuild emails, but someone must approve which audience should receive which messages. That responsibility should remain explicit throughout the transition.
+
+## Inventory every point that depends on Mailchimp
+
+List the visible signup forms, footer forms, landing pages, lead magnets and campaign links. Then list less visible dependencies: embedded forms in old articles, automated messages, connected checkout tools, customer relationship records and scheduled campaigns. Include the person who knows how each part works.
+
+For each entry point, record the promise made to the subscriber and what happens after submission. A general newsletter, a downloadable checklist and a customer onboarding email are different journeys. Do not collapse them into one undifferentiated mailing list simply because the new system uses different labels.
+
+Save the public URLs and the current approved copy. Note whether an old email links to a provider-hosted page that must remain available. A migration can appear complete inside the new dashboard while a useful link in an earlier campaign still leads to the wrong place.
+
+The inventory becomes your test list. Every entry point should have a decision: replace, keep temporarily, retire with an appropriate alternative, or investigate before switching. “Probably unused” is a reason to check, not a reliable retirement plan.
+
+## Back up the account before editing the audience
+
+Mailchimp's [account export guidance](https://mailchimp.com/help/export-back-up-data/) describes export options for audiences, emails, templates and reporting data. Audience exports separate subscribed, unsubscribed, cleaned and transactional non-subscribed contacts. Check the documented export scope instead of assuming a single contacts file contains the whole system.
+
+Create a dated working record of what you exported and where it is held. Restrict access to people who need it for the migration. An audience export contains contact data; it should not become a broadly shared project attachment or material pasted into a general-purpose AI prompt.
+
+Keep the untouched export separate from the working copy used for mapping and cleanup. If a transformation goes wrong, you need to understand the original state. Record which files were changed, by whom and for what purpose. Avoid a situation in which several colleagues make conflicting edits to the only copy.
+
+Backups also need a retention decision. Agree how long they are needed and who will handle later removal under the business's applicable obligations. This article is operational planning guidance, not legal advice about a particular jurisdiction or retention period.
+
+## Preserve subscription status as a separate decision
+
+An email address does not establish permission to send marketing. Keep the evidence and status needed to respect each person's preferences. Do not turn an unsubscribed or uncertain record into an active subscriber merely because a new import screen offers a convenient checkbox.
+
+Create a status-mapping document before importing. Separate records intended for active marketing from suppression records, records held for another purpose and records requiring review. If the same person appears in several sources with conflicting information, flag the conflict for an authorised decision instead of silently choosing the most commercially convenient status.
+
+Kit's [pre-import guidance](https://help.kit.com/en/articles/5027047-importing-subscribers-into-kit-what-to-know-faqs) requires permission to email subscribers. Brevo's [contact import guide](https://help.brevo.com/hc/en-us/articles/115000719584-Import-your-contacts-to-Brevo) documents list selection, attribute mapping and blocklisting options. Read the destination's current instructions for how to represent the required statuses.
+
+Do not use this migration as a reason to contact a suppressed audience and ask them to subscribe again through a different tool. Where the correct treatment is unclear, stop that part of the import and obtain the appropriate specialist or provider guidance.
+
+## Build a field map that someone else can understand
+
+For every field, record the source name, meaning, destination field, format, transformation and reason it is needed. A field named “type” might describe a subscriber preference, a customer tier or an internal note. Mapping the label without understanding the meaning can create an incorrect segment.
+
+Treat blank values deliberately. Does a blank mean unknown, not applicable or intentionally removed? Decide whether an import should preserve an existing destination value or replace it. Test this behaviour on authorised records rather than discovering the answer after changing the full audience.
+
+Avoid carrying every historic field into the replacement. A small team benefits from a concise data model it can maintain. Keep information required for the actual journey and the business's responsibilities, and review uncertain material before moving it. More columns do not automatically create better personalisation.
+
+Use ordinary examples in the map, such as “newsletter topic preference,” without putting real customer data into public project documents. The map should explain the logic clearly enough for a colleague to check it without needing unrestricted access to the entire audience.
+
+## Plan Brevo and Kit imports around their documented behaviour
+
+Brevo's import process allows the team to map data to attributes, choose lists and review blocklisting or update settings. Our recommendation is to make those settings part of the signed-off migration checklist, rather than decisions taken from memory during the final upload.
+
+Kit documents importing into forms, sequences or tags and warns that relevant automation entry points can affect imported subscribers. Its guide also explains that importing into a sequence can start its emails according to the sequence settings and exclusions. Review that behaviour before placing a live audience into the intended destination.
+
+Keep the first import small and authorised. Include the cases that could change the outcome: an existing destination record, a blank optional field, a suppressed contact and a subscriber with a particular preference. The purpose is to verify mapping and routing, not to send an unannounced trial campaign to customers.
+
+Vendor interfaces and plans can change. Follow the current documentation for the actual account, and record the selected settings. A generic migration article should help you ask the right questions; it should not replace the final account-specific review.
+
+## Rebuild the first journey before the complicated branches
+
+Choose the minimum useful journey to launch. For example, a subscriber requests a resource, receives the expected message and can manage their subscription. Make that path clear before recreating a long tree of historic automations that nobody has recently reviewed.
+
+Write down entry conditions, delays, stop conditions and exclusions. Identify what should happen if someone is already a customer, has already received the resource or changes their preferences. A visually similar automation diagram does not establish that two systems behave identically.
+
+Review the email copy as part of the rebuild. Remove promises the business no longer fulfils and links to retired pages. Ensure the sender and reply route are recognisable and monitored. A successful technical import still leaves a poor experience if the first message is confusing or a reply disappears into an unattended mailbox.
+
+Use the [campaign brief template](/insights/campaign-brief-template) to align the message and destination. A migration is a useful moment to clarify the journey, but keep optional editorial changes separate from the essential switch so the project remains manageable.
+
+## Replace website forms with a clear handover
+
+For each website form, confirm the visible wording, required fields, destination audience, confirmation behaviour and follow-up owner. Include the footer and older articles. If a form delivers a resource, test that the resource still opens and that its link points to the intended version.
+
+Avoid changing every public form before the replacement journey is ready. Agree the switch order, a period of closer monitoring and the person who can restore the previous arrangement if a significant problem appears. Keep live sending controlled while testing.
+
+Check the website on a phone and with a keyboard. Inspect labels, error messages and the success message. A form should tell a person what happened after submission and what to expect next. Do not count the submit-button click as evidence that the destination accepted the record.
+
+If the website also has a sales enquiry form, keep that journey distinct. A newsletter subscription and a request for paid help deserve different reporting and follow-up. Our [lead tracking guide](/insights/ga4-lead-tracking-small-business) explains the measurement distinction.
+
+## Review sender setup with the right owner
+
+Ask the selected provider which sender and domain checks are required for the intended use. Keep the instructions attached to the project record and have the authorised domain owner review any proposed DNS change. Do not copy records from an unrelated account or an old tutorial.
+
+Identify essential operational messages before moving anything. Receipts, booking confirmations and service notifications may depend on a separate system or arrangement. Confirm those dependencies rather than assuming the marketing migration covers them. A newsletter project should not interrupt an unrelated customer task.
+
+Give each collaborator their own appropriate access where the service supports it. Avoid circulating a shared account password as a substitute for a handover. Decide who can import contacts, edit automation and authorise live sending, and review that access when the project ends.
+
+Document the recovery route. If a critical message does not arrive during an authorised test, the team should know which system to inspect and who can pause the affected journey. This is easier to establish before the switch than while a live campaign is waiting.
+
+## A practical acceptance checklist
+
+The following is a proposed checklist, not a report of passed tests. Mark each item with the test date, tester, outcome and evidence. Keep customer information out of the general summary.
+
+- The approved export is available to the authorised migration team.
+- Subscription and suppression decisions are mapped and reviewed.
+- Sample records retain the intended fields and preferences.
+- Importing does not start an unexpected automation.
+- Every active public form reaches the intended destination.
+- Confirmation and resource links work on the tested devices.
+- An authorised subscriber receives the intended first message.
+- Preference changes and unsubscribe behaviour are checked.
+- Replies reach the correct monitored address.
+- The team knows how to pause sending and investigate a problem.
+
+Do not mark a whole journey passed because one email arrived. A form can create the wrong tag while still sending a welcome message. Check the record and the intended routing as well as the visible message.
+
+## An example transition plan without invented results
+
+Imagine a small consultancy with a general newsletter and a separate checklist download. This is a planning example, not a real client account. The owner wants to assess a move because the current arrangement is difficult to maintain, not because a new provider has promised a particular sales increase.
+
+The first deliverable is an inventory of the two entry points, their promises and the messages that follow. The second is a field and status map. The team then rebuilds one authorised test journey, verifies it, and decides whether the destination supports the required scope before moving the wider audience.
+
+At the switch, the team records which form changed, which sending system is active and who checks new signups. A newly discovered old form becomes a tracked task, rather than a reason to import everything again without reviewing what changed since the previous export.
+
+The migration is accepted when the agreed journeys and controls have been verified. Any later claim about cost savings, engagement or enquiries requires separate evidence. The fact that the system moved does not establish that the business outcome improved.
+
+## Keep a change log and an exit decision
+
+Record the switch time, active systems, unresolved issues and approval owner. Account for contacts who joined or changed preferences between the initial export and the final transition. Agree how those changes will be reconciled so the new system does not begin with an outdated status record.
+
+Retain relevant historical reports in a usable form before closing the old account. Decide which hosted assets or links still depend on it and what will replace them. Confirm current cancellation and data-access terms directly with the provider instead of assuming the dashboard remains available indefinitely.
+
+Give the business a short handover: how to review signups, edit the first message, handle a reply, pause a journey and request help. A migration is incomplete if the only person who understands the replacement is the person who installed it.
+
+[Talk to Brands Essential about your email and website setup](https://www.brands-essential.com/contact). Bring your current signup routes, destination shortlist and budget. We can help scope the forms, copy, transition checks and ongoing marketing responsibilities around what the team actually needs.
+
+## What should be included in a migration quote?
+
+Ask for an inventory, field and status mapping, a controlled sample import, the agreed form and message rebuilds, acceptance checks and handover. Identify which live journeys are included by name. “Email setup” is too broad to establish whether the footer form, resource download and existing sequence are part of the same price.
+
+Separate essential transition work from optional redesign. Rewriting an entire newsletter archive, developing a new lead magnet and moving the active signup path are different deliverables. A clear quote lets the owner defer optional work without removing a check needed for the replacement to function.
+
+Ask who will handle a discrepancy discovered after switching. Agree the review route and what supporting records will be retained. The migration partner should be able to explain what was moved, what was intentionally left behind and how the team verified the agreed scope. That is a more useful acceptance standard than simply showing an imported contact count.
+
+## Sources and review scope
+
+Official documentation checked December 1, 2026: [Mailchimp: Export and Back Up Account Data](https://mailchimp.com/help/export-back-up-data/), [Brevo: Import your contacts](https://help.brevo.com/hc/en-us/articles/115000719584-Import-your-contacts-to-Brevo), and [Kit: Importing subscribers, what to know and FAQs](https://help.kit.com/en/articles/5027047-importing-subscribers-into-kit-what-to-know-faqs). No live customer data was migrated for this article. The checklist and consultancy scenario are original planning material. Cover image depicts a fictional AI-generated editorial scene.
