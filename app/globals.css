@@ -294,3 +294,4 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 @media(max-width:700px) { .article-answer { padding:20px; }.footer-links { flex-wrap:wrap; row-gap:18px; } }
 .footer-links { flex-wrap:wrap; justify-content:center; }
 @media(max-width:360px) { .main-nav { min-width:0; gap:12px; }.header-main { min-width:0; }.header-cta { font-size:0; }.header-cta span { font-size:17px; }.main-nav a { font-size:9px; } }
+.article-answer-question { font:400 22px/1.35 var(--font-display),sans-serif; margin:14px 0 0; }

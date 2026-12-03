@@ -88,7 +88,7 @@ export default async function ArticlePage({ params }: Props) {
           <span>Research-led comparison · See the source notes for check dates</span>
         </nav>
       )}
-      {article.faqs?.length ? <section className="article-answer" aria-label="Quick answer"><p className="section-label">The short answer</p><p>{article.faqs[0].answer}</p></section> : null}
+      {article.faqs?.length ? <section className="article-answer" aria-label="Quick answer"><p className="section-label">The short answer</p><p className="article-answer-question"><strong>{article.faqs[0].question}</strong></p><p>{article.faqs[0].answer}</p></section> : null}
       <details className="article-contents"><summary>In this guide <span>{headings.length} sections</span></summary><nav aria-label="Article contents"><ol>{headings.map((heading) => <li key={heading.id}><a href={`#${heading.id}`}>{heading.text}</a></li>)}</ol>{article.faqs?.length ? <a href="#article-faq">Frequently asked questions →</a> : null}</nav></details>
       <div className="prose">
         <MDXRemote source={article.body} components={mdxComponents} />
