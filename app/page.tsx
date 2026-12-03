@@ -5,7 +5,7 @@ import { sections, sectionSlug, site } from "@/lib/site";
 
 export default function Home() {
   const articles = getAllArticles();
-  const featured = articles.find((article) => article.featured) || articles[0];
+  const featured = articles.find((article) => article.slug === "website-project-planner") || articles[0];
   const remaining = articles.filter((article) => article.slug !== featured?.slug).slice(0, 6);
   const jsonLd = {
     "@context": "https://schema.org",
@@ -42,7 +42,7 @@ export default function Home() {
 
       <section id="latest" className="latest-section home-panel">
         <div className="shell"><div className="section-heading"><div><p className="section-label">Fresh thinking</p><h2>Latest insights</h2></div><p>Useful, direct, and designed to help you make the next marketing decision with confidence.</p></div>
-          <div className="card-grid">{remaining.map((article) => <ArticleCard article={article} key={article.slug} />)}</div>
+          <div className="card-grid">{remaining.map((article) => <ArticleCard article={article} key={article.slug} />)}</div><p className="archive-library-link"><Link href="/library">Search and browse all Insights →</Link></p>
         </div>
       </section>
 

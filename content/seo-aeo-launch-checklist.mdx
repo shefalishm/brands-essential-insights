@@ -3,7 +3,6 @@ title: "SEO and AEO website launch checklist"
 description: "A concise pre-launch quality checklist for crawling, metadata, structured content, measurement, and conversion readiness."
 section: "SEO & AEO"
 date: "2026-08-27"
-readingTime: "6 min read"
 eyebrow: "Launch with a reliable foundation, then improve using real behaviour."
 image: "/images/articles/seo-aeo-launch-checklist.jpg"
 imageAlt: "Digital team monitoring a website launch from a rooftop studio"
@@ -14,8 +13,9 @@ faqs:
     answer: "No. A sitemap helps discovery but does not guarantee indexing. Pages still need to be accessible, canonical, useful and internally connected."
   - question: "Which structured data should a new site use?"
     answer: "Use types that accurately describe visible content and are supported for your use case, such as organisation, breadcrumb and article data. Validate the implementation."
+standalone: true
+updated: "2026-12-03"
 ---
-
 ## Discovery and indexing
 
 - Production pages return the intended status codes.
@@ -50,3 +50,33 @@ faqs:
 ## After launch
 
 Inspect priority URLs, submit the sitemap, monitor crawl and indexing patterns, and test real enquiries. A launch checklist reduces avoidable errors; ongoing relevance, evidence and iteration create durable visibility.
+
+## Turn the checklist into an acceptance record
+
+Give each check a URL or page template, expected result, observed result, owner and decision. Mark a check untested when it has not been run. A tick beside SEO ready is not evidence that a published page is accessible or useful.
+
+Group blockers separately from improvements. A production noindex directive, missing required content or a broken enquiry route should be resolved before a decorative issue. Keep a named person responsible for the final launch decision.
+
+## Check the actual production destination
+
+Confirm HTTPS addresses, status codes and canonical destinations on the live hostname. A successful staging check does not establish that production configuration is correct. Inspect representative page types and important incoming URLs, including old addresses if the project changes them.
+
+Read the generated sitemap rather than assuming it reflects the intended content list. Check its canonical destinations and link to priority pages through navigation or relevant content. A sitemap is a discovery aid, not a substitute for a browseable site.
+
+## Verify forms and measurement as separate systems
+
+An authorised test should confirm that the form accepts valid information and that the intended destination receives it. Check failure feedback too. Keep test entries labelled and excluded from enquiry reporting. W3C's [notification guidance](https://www.w3.org/WAI/tutorials/forms/notifications/) explains the importance of clear success and error feedback.
+
+Check analytics under the consent conditions the site supports. Distinguish an enquiry-link click from an accepted submission. Document the event definition so a later dashboard does not count every attempt as a received lead. Use the [GA4 tracking checklist](/insights/ga4-lead-tracking-small-business) for the measurement review.
+
+## Review AI visibility requirements with current sources
+
+Google's [AI optimisation guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) describes useful content, technical accessibility, indexing and snippet eligibility, plus Search Console inclusion controls. Meeting conditions does not guarantee crawling, indexing or display. Do not treat special AI files or schema as a prerequisite stated by that guide.
+
+Check markup against the visible page and validate its structure. A valid object does not establish that every search feature will be offered for your site or content type. Keep the feature's current eligibility requirements separate from syntax validation.
+
+## Close the release with a review window
+
+Retain the acceptance record, configuration notes and rollback owner. Schedule a practical post-launch review of errors, received enquiries and indexing patterns. Avoid changing many unrelated elements in response to an isolated early fluctuation.
+
+For URL-changing projects, use the [migration guide](/insights/seo-website-migration-checklist). [Contact Brands Essential](https://www.brands-essential.com/contact) to scope an implementation review around the pages and journeys that matter to the business.

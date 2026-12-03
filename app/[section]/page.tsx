@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArticleCard } from "@/components/ArticleCard";
-import { getArticlesBySection } from "@/lib/content";
+import { ArticleArchive } from "@/components/ArticleArchive";
+import { articlePreview, getArticlesBySection } from "@/lib/content";
 import { sections, sectionSlug, type Section } from "@/lib/site";
 
 const descriptions: Record<Section, string> = {
@@ -47,6 +47,6 @@ export default async function SectionPage({ params }: Props) {
   const articles = getArticlesBySection(section);
   return <>
     <section className="listing-hero"><div className="shell"><p className="kicker">Brands Essential / {section}</p><h1>{section}</h1><p>{descriptions[section]}</p></div></section>
-    <section className="shell listing-grid">{articles.map((article) => <ArticleCard key={article.slug} article={article} />)}</section>
+    <section className="shell archive-section"><ArticleArchive articles={articles.map(articlePreview)} /></section>
   </>;
 }

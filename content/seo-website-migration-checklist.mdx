@@ -3,7 +3,6 @@ title: "The SEO-safe website migration guide"
 description: "Protect organic visibility during a redesign or platform move with a practical before, launch-day, and post-launch process."
 section: "SEO & AEO"
 date: "2026-09-01"
-readingTime: "11 min read"
 eyebrow: "Preserve proven value while improving the site around it."
 image: "/images/articles/seo-website-migration-checklist.jpg"
 imageAlt: "Technical leads connecting systems during a website migration"
@@ -14,8 +13,9 @@ faqs:
     answer: "No. Redirect an old URL to the closest relevant replacement. If no meaningful equivalent exists, retiring it with the correct status can be better than an irrelevant redirect."
   - question: "Can the domain and platform be changed at the same time?"
     answer: "It is possible, but simultaneous changes increase diagnostic complexity. Phase major changes when business constraints allow."
+standalone: true
+updated: "2026-12-03"
 ---
-
 ## Before development
 
 Create a complete URL inventory using the sitemap, analytics, search performance, backlink data and a crawl. Label pages to keep, improve, consolidate or retire. Record titles, descriptions, headings, canonical tags, index directives and structured data for pages that matter.
@@ -45,3 +45,33 @@ Avoid reacting to every daily fluctuation. Compare meaningful periods and annota
 ## Make migration one workstream
 
 SEO cannot be a final-day checklist owned by one specialist. Strategy, copy, design and development decisions all affect what search systems can find and what users experience. Put migration requirements into the build plan from the beginning.
+
+## Build a URL decision register
+
+Use one row per existing address. Record current status, page purpose, evidence of value, proposed destination, decision owner and test result. Choose retain, improve, consolidate or retire deliberately. A page's age alone is not a reason to remove it.
+
+Check the proposed destination for equivalent subject matter. If there is no useful replacement, a redirect to an unrelated homepage can confuse visitors. Google's [site-move documentation](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) explains mapping URLs and monitoring a move. Apply it to the actual URL changes, rather than assuming every redesign is a domain migration.
+
+## Separate staging access from production indexing
+
+Decide how a staging environment is restricted and who may review it. Before launch, inspect the production configuration separately. Confirm that restrictions intended for staging have not been copied into production and that private environments remain protected.
+
+Record where canonical URLs, redirects and robots directives are configured. A mistake in a shared template can affect several destinations, so include at least one example of each page type in the acceptance record. Test important pages directly rather than relying on the visual homepage review.
+
+## Rehearse the redirect checks
+
+For each changed address, confirm the response and final destination. Check internal links so normal navigation goes directly to the new address instead of relying on a redirect. Inspect image and download references where they are part of valuable content.
+
+Keep the mapping in an editable, versioned record with the release. Do not generate the entire mapping from similar-looking slugs without checking page meaning. A redirect is a relationship between content, not simply a text transformation.
+
+## Define launch authority and recovery conditions
+
+Name the person who can approve release, the person who can restore the previous version and the conditions that justify recovery. Agree how new enquiries or edits will be handled during a rollback. A backup without a workable restoration process is an incomplete plan.
+
+Check the agreed enquiry route immediately after release using an authorised test. Keep the analytics configuration and consent behaviour in the review. A website can look correct while notification routing or event definitions have changed.
+
+## Monitor patterns with the launch date attached
+
+Review crawl and indexing reports, important landing pages and received enquiries. Distinguish an individual missing URL from a template-wide failure. Compare consistent reporting windows and annotate other campaigns or business changes that may influence demand. Do not promise a fixed recovery period.
+
+Use the [website handover checklist](/insights/website-ownership-handover-checklist) to preserve account access and ownership. [Contact Brands Essential](https://www.brands-essential.com/contact) with the existing site, planned changes and deadline to identify the migration work that belongs in scope before development starts.

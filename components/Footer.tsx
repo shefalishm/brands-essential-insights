@@ -13,7 +13,7 @@ export function Footer() {
           <Link href="/">Insights</Link>
           <Link href="/marketing-tools">Tools &amp; Tips</Link>
           <a href={`${site.wixUrl}/contact`}>Contact</a>
-          <a href={`${site.wixUrl}/privacy-policy`}>Privacy</a>
+          <Link href="/library">Search</Link><Link href="/editorial">Editorial approach</Link><a href={`${site.wixUrl}/privacy-policy`}>Privacy</a>
         </div>
         <p>© {new Date().getFullYear()} Brands Essential</p>
       </div>

@@ -3,7 +3,7 @@ import Image from "next/image";
 import type { Article } from "@/lib/content";
 import { findToolCategory } from "@/lib/marketing-tools";
 
-export function ArticleCard({ article, featured = false }: { article: Article; featured?: boolean }) {
+export function ArticleCard({ article, featured = false }: { article: Pick<Article, "slug" | "title" | "description" | "section" | "readingTime" | "image" | "toolCategory">; featured?: boolean }) {
   return (
     <article className={`article-card ${featured ? "article-card-featured" : ""}`}>
       <Link href={`/insights/${article.slug}`} aria-label={`Read ${article.title}`}>

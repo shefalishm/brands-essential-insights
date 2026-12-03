@@ -5,6 +5,10 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { site } from "@/lib/site";
 import "./globals.css";
+import localFont from "next/font/local";
+
+const montserrat = localFont({ src: "./fonts/montserrat-latin.woff2", weight: "400 600", display: "swap", variable: "--font-body" });
+const questrial = localFont({ src: "./fonts/questrial-latin.woff2", weight: "400", display: "swap", variable: "--font-display" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -56,5 +60,5 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#121f36" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body><Header /><main>{children}</main><Footer /><Suspense fallback={null}><AnalyticsConsent /></Suspense></body></html>;
+  return <html lang="en" className={`${montserrat.variable} ${questrial.variable}`}><body><a className="skip-link" href="#main-content">Skip to content</a><Header /><main id="main-content" tabIndex={-1}>{children}</main><Footer /><Suspense fallback={null}><AnalyticsConsent /></Suspense></body></html>;
 }

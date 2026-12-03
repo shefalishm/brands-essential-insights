@@ -6,8 +6,14 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import { getAllArticles, getArticle, getRelatedArticles } from "@/lib/content";
 import { sectionSlug, site } from "@/lib/site";
 import { ArticleCard } from "@/components/ArticleCard";
-import { getEditorialExpansion } from "@/lib/editorial-depth";
+import { articleHeadings, headingId } from "@/lib/article-headings";
+import { Children, isValidElement, type ReactNode } from "react";
 import { findToolCategory } from "@/lib/marketing-tools";
+
+function plainText(node: ReactNode): string {
+  return Children.toArray(node).map((child) => isValidElement<{ children?: ReactNode }>(child) ? plainText(child.props.children) : String(child)).join("");
+}
+const mdxComponents = { h2: ({ children }: { children?: ReactNode }) => <h2 id={headingId(plainText(children))}>{children}</h2> };
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -44,8 +50,9 @@ export default async function ArticlePage({ params }: Props) {
   const toolCategory = article.toolCategory ? findToolCategory(article.toolCategory) : undefined;
   const isTools = article.section === "Marketing Tools & Tips";
   const related = getRelatedArticles(article);
+  const headings = articleHeadings(article.body);
   const graph: Record<string, unknown>[] = [
-    { "@type": "Article", headline: article.title, description: article.description, image: `${site.url}${article.image}`, datePublished: article.date, dateModified: article.updated ?? article.date, mainEntityOfPage: `${site.url}/insights/${article.slug}`, articleSection: article.section, author: { "@type": "Organization", name: "Brands Essential", url: site.wixUrl }, publisher: { "@type": "Organization", name: "Brands Essential", url: site.wixUrl } },
+    { "@type": "Article", headline: article.title, description: article.description, image: `${site.url}${article.image}`, datePublished: article.date, dateModified: article.updated ?? article.date, mainEntityOfPage: `${site.url}/insights/${article.slug}`, articleSection: article.section, author: { "@type": "Organization", name: "Brands Essential", url: `${site.url}/editorial` }, publisher: { "@type": "Organization", name: "Brands Essential", url: site.wixUrl } },
     { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Insights", item: site.url }, { "@type": "ListItem", position: 2, name: article.section, item: `${site.url}/${sectionSlug(article.section)}` }, ...(toolCategory ? [{ "@type": "ListItem", position: 3, name: toolCategory.name, item: `${site.url}/marketing-tools/${toolCategory.slug}` }] : []), { "@type": "ListItem", position: toolCategory ? 4 : 3, name: article.title, item: `${site.url}/insights/${article.slug}` }] },
   ];
   if (article.faqs?.length) graph.push({ "@type": "FAQPage", mainEntity: article.faqs.map(({ question, answer }) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) });
@@ -61,7 +68,7 @@ export default async function ArticlePage({ params }: Props) {
           <h1>{article.title}</h1>
           <p>{article.description}</p>
           <div className="article-meta">
-            <span>By Brands Essential</span>
+            <Link href="/editorial">By Brands Essential editorial team</Link>
             <time dateTime={article.date}>{formatArticleDate(article.date)}</time>
             {article.updated && <span>Updated <time dateTime={article.updated}>{formatArticleDate(article.updated)}</time></span>}
             <span>{article.readingTime}</span>
@@ -78,24 +85,14 @@ export default async function ArticlePage({ params }: Props) {
           <Link href="/marketing-tools">All marketing tools</Link>
           <span aria-hidden="true">/</span>
           <Link href={`/marketing-tools/${toolCategory.slug}`}>{toolCategory.name}</Link>
-          <span>Research-led comparison · Checked {formatArticleDate(article.updated ?? article.date)}</span>
+          <span>Research-led comparison · See the source notes for check dates</span>
         </nav>
       )}
-      {article.faqs?.length ? (
-        <section className="quick-read" aria-labelledby="quick-read-title">
-          <p className="section-label">The quick read</p>
-          <h2 id="quick-read-title">Key questions at a glance</h2>
-          {article.faqs.slice(0, 3).map(({ question, answer }) => (
-            <details key={question}>
-              <summary>{question}<span aria-hidden="true">+</span></summary>
-              <p>{answer}</p>
-            </details>
-          ))}
-        </section>
-      ) : null}
+      {article.faqs?.length ? <section className="article-answer" aria-label="Quick answer"><p className="section-label">The short answer</p><p>{article.faqs[0].answer}</p></section> : null}
+      <details className="article-contents"><summary>In this guide <span>{headings.length} sections</span></summary><nav aria-label="Article contents"><ol>{headings.map((heading) => <li key={heading.id}><a href={`#${heading.id}`}>{heading.text}</a></li>)}</ol>{article.faqs?.length ? <a href="#article-faq">Frequently asked questions →</a> : null}</nav></details>
       <div className="prose">
-        <MDXRemote source={`${article.body}\n${getEditorialExpansion(article)}`} />
-      {article.faqs?.length ? <section className="faq-section"><p className="section-label">Frequently asked questions</p><h2>Questions, answered</h2>{article.faqs.map(({ question, answer }) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><p>{answer}</p></details>)}</section> : null}
+        <MDXRemote source={article.body} components={mdxComponents} />
+      {article.faqs?.length ? <section className="faq-section" id="article-faq"><p className="section-label">Frequently asked questions</p><h2>Questions, answered</h2>{article.faqs.map(({ question, answer }) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><p>{answer}</p></details>)}</section> : null}
       <section className="article-cta" data-cta="article-end"><span>{isTools ? "Need a clearer marketing workflow?" : "Planning your next step?"}</span><h2>{article.cta?.title ?? (isTools ? "Build a marketing workflow your team can maintain." : "Build a website around your customers and budget.")}</h2><p>{article.cta?.description ?? "Tell Brands Essential what you need, what is already working and the budget you can sustain. Agree a useful first phase and the responsibilities before adding more."}</p><div><a className="button button-light" href={`${site.wixUrl}/contact`}>{article.cta?.label ?? (isTools ? "Discuss your marketing setup" : "Discuss your website")} <span aria-hidden="true">↗</span></a><a href={`mailto:${site.email}?subject=Website%20project%20enquiry`}>Email us directly</a></div></section>
       </div>
     </div>

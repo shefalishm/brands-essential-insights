@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-03",
+  "scope": "shefalishm/brands-essential-insights",
+  "changes": [
+    "Removed shared editorial expansion; replaced it with topic-specific sections on 17 legacy articles",
+    "Added searchable, filtered, paginated archives and a crawlable 127-article library index",
+    "Added article short answers, collapsible contents and heading anchors",
+    "Added an editorial approach page and linked organisational bylines",
+    "Refreshed 61 retired Google AI documentation links and qualified outdated claims",
+    "Added mobile category menu, route-change collapse, skip link and focus styles",
+    "Self-hosted compressed Montserrat and Questrial fonts with OFL licenses",
+    "Featured the website quote worksheet on the homepage"
+  ],
+  "verification": {
+    "lint": "passed",
+    "productionBuild": "passed",
+    "automatedTests": 9,
+    "browserPreview": [
+      "pagination",
+      "query search",
+      "empty results",
+      "city filter",
+      "contents links",
+      "font preloads",
+      "390px layout",
+      "complete article index"
+    ]
+  },
+  "cityReview": "30 distinct city briefs retained after overlap review; no bulk deletion or redirects",
+  "pendingExternalChanges": [
+    "Wix contact form optional fields and expectations",
+    "Wix footer Insights destination"
+  ],
+  "performanceNote": "Public PageSpeed API returned HTTP 429; no Lighthouse score or field CWV improvement is claimed"
+}

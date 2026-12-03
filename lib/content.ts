@@ -4,7 +4,6 @@ import matter from "gray-matter";
 import { cache } from "react";
 import type { Section } from "@/lib/site";
 import type { ToolCategorySlug } from "@/lib/marketing-tools";
-import { getEditorialExpansion } from "@/lib/editorial-depth";
 
 export type Article = {
   slug: string;
@@ -37,7 +36,7 @@ export const getAllArticles = cache((): Article[] => {
       const slug = file.replace(/\.mdx?$/, "");
       const { data, content } = matter(fs.readFileSync(path.join(contentDirectory, file), "utf8"));
       const article = { slug, ...data, body: content } as Article;
-      const totalWords = `${content} ${getEditorialExpansion(article)}`.trim().split(/\s+/).length;
+      const totalWords = content.trim().split(/\s+/).length;
       article.readingTime = `${Math.max(1, Math.ceil(totalWords / 210))} min read`;
       return article;
     })
@@ -48,6 +47,9 @@ export const getArticle = cache((slug: string) => getAllArticles().find((article
 
 export const getArticlesBySection = (section: Section) =>
   getAllArticles().filter((article) => article.section === section);
+
+export const articlePreview = ({ slug, title, description, section, date, readingTime, image, imageAlt, toolCategory, keywords }: Article) =>
+  ({ slug, title, description, section, date, readingTime, image, imageAlt, toolCategory, keywords });
 
 export function getRelatedArticles(article: Article) {
   const all = getAllArticles().filter(({ slug }) => slug !== article.slug);
