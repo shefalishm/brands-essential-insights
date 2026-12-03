@@ -1,0 +1,173 @@
+---
+title: "Contact Form Not Sending Emails? A Website Repair Checklist"
+description: "Find where your website enquiry route fails: fields, accepted submissions, notifications or inbox delivery. Includes Wix checks and a controlled test plan."
+section: "Website Development"
+keywords: ["website contact form not working", "contact form not sending emails", "Wix form email notifications", "website enquiry form troubleshooting"]
+imageAlt: "Fictional business owner and developer testing a tablet form in a warm magenta workspace"
+relatedSlugs: ["ga4-lead-tracking-small-business", "typeform-vs-jotform-vs-tally", "small-business-website-maintenance-services"]
+cta: {"title": "Repair the enquiry journey with a clear scope.", "description": "Share the affected page and observed symptom. Discuss a focused review of form usability, submission records, notifications and measurement.", "label": "Discuss your website repair"}
+faqs: [{"question": "Why is my website contact form not sending emails?", "answer": "Identify whether the form rejected the request, failed to record it or failed to notify the intended recipient. Inspect each stage separately using one authorised internal test."}, {"question": "Does a success message prove the enquiry reached my inbox?", "answer": "No. Check the accepted record and notification route separately. A visible confirmation, stored submission and delivered staff email are different observations."}, {"question": "Where should I check Wix form submissions?", "answer": "Wix's Forms overview describes tracking submissions in the dashboard. Confirm the correct live site, form product and form identity before diagnosing the notification."}, {"question": "Will changing my Wix account email update every form recipient?", "answer": "Wix's troubleshooting documentation says account email changes do not automatically update recipients in form automations. Inspect each relevant automation's recipient configuration."}, {"question": "How should I test a contact form safely?", "answer": "Use authorised internal contact details, label the request as a test, submit once and trace the corresponding record and notification. Keep internal tests out of sales reporting."}, {"question": "Should clicking Submit count as a confirmed lead?", "answer": "A click records an attempt, not necessarily an accepted or received enquiry. Define the success signal, verify the measurement and reconcile it with the business record."}]
+date: "2026-12-03"
+standalone: true
+image: "/images/articles/website-contact-form-not-working.webp"
+---
+
+## Why is your website contact form not sending enquiries?
+
+First determine which stage failed: the visitor could not submit, the website did not record the request, or the notification did not reach the intended inbox. Test those stages separately with one authorised internal submission. A missing email does not prove the form lost the enquiry, and a success message does not prove the business received it.
+
+This guide is for small-business owners and the people maintaining their websites. It combines an original troubleshooting method with official Wix and W3C guidance checked on December 3, 2026. It does not diagnose your particular site without inspection. The test cases are proposed checks, not evidence that Brands Essential has submitted a form on your behalf.
+
+If you are choosing a new form product, our [Typeform, Jotform and Tally comparison](/insights/typeform-vs-jotform-vs-tally) covers the buying decision. Here the job is narrower: establish where an existing enquiry journey fails before replacing tools or rebuilding the contact page.
+
+## Separate the visitor interface from the notification
+
+Draw the route from the public form to the person who answers. Include the page, submission handler or platform record, notification action, destination inbox and any CRM connection. Give each stage an owner. If nobody knows where the accepted record lives, make that an explicit question for the maintainer.
+
+For a custom site, ask the developer to identify the actual architecture. Do not assume it matches a builder's dashboard. For a builder, identify the exact form product and version. A familiar visual design can conceal a different submission route from the one described in an old support article.
+
+Keep four observations distinct: the button was activated, the request was accepted, the expected business record was created and the intended person received the notification. These can be connected, but none should be silently substituted for another in the incident report.
+
+## Record the symptom before changing settings
+
+Write the public URL, date and time, device context, expected action and exact observed result. Did a field reject an entry? Did the button remain disabled? Did a spinner persist? Did a confirmation appear while the inbox stayed empty? Retain a screenshot without exposing private form contents.
+
+Ask whether the issue affects one form or every form. Identify the last known working observation and any relevant site, account or integration changes. Treat that history as context rather than proof of cause. A problem appearing after an edit does not by itself establish that the edit caused it.
+
+Preserve the existing configuration before making changes. If several people are investigating, agree who can edit what. Changing recipients, spam settings, field requirements and integrations simultaneously can make it difficult to establish which stage actually failed or whether the repair is complete.
+
+## Use a simple diagnostic worksheet
+
+The following worksheet is an operating method, not a product-specific promise. Fill it with observations from your own authorised test. Where a stage is not observable to you, ask the person responsible for that system rather than filling the gap with an assumption.
+
+<div className="comparison-scroll" role="region" aria-label="Practical decision checklist" tabIndex={0}>
+<table className="comparison-table">
+<caption>Practical decision checklist</caption>
+<thead><tr><th scope="col">Stage</th><th scope="col">Question</th><th scope="col">Evidence to inspect</th></tr></thead>
+<tbody>
+<tr><td>Public page</td><td>Can the intended visitor reach and use the form?</td><td>Actual page, controls and visible instructions</td></tr>
+<tr><td>Validation</td><td>Does the form explain a rejected entry?</td><td>Field-level message and correction path</td></tr>
+<tr><td>Acceptance</td><td>Did the website accept this request?</td><td>Relevant platform or application record</td></tr>
+<tr><td>Routing</td><td>Which action should notify the team?</td><td>Form-specific automation and destination</td></tr>
+<tr><td>Delivery</td><td>Did the destination receive this message?</td><td>Intended inbox and appropriate delivery evidence</td></tr>
+<tr><td>Follow-up</td><td>Who owns the received enquiry?</td><td>Business record and assigned next action</td></tr>
+<tr><td>Measurement</td><td>Which action did analytics record?</td><td>Verified event definition, separate from business receipt</td></tr>
+</tbody>
+</table>
+</div>
+
+Keep the test identifier consistent across the record and notification. A distinctive internal label helps the team locate the same request in each stage without searching through unrelated customer information. Agree how internal tests will be excluded from enquiry reporting.
+
+## Prepare one authorised internal test
+
+Use an address and phone number you are permitted to submit to this business system. Label the message clearly as an internal test and explain that it should be excluded from sales reporting. Avoid impersonating a prospect or adding medical, financial or other unnecessary private details.
+
+Tell the person monitoring the inbox what you expect to happen. Record the intended form and recipient before submission. A test is easier to interpret when the team knows which route is being checked and does not confuse the test with a genuine request needing follow-up.
+
+Submit once, observe the result and then locate the corresponding record. If the result is unclear, investigate before pressing the button repeatedly. Several identical submissions can create confusion about duplicates and make it harder to match the website action with a particular notification.
+
+## If visitors cannot complete the fields
+
+Inspect the visible instructions and required-field indicators. Ask whether the form explains the expected format and gives a practical correction when an entry is rejected. Try the normal keyboard path and the mobile layout, using authorised test details.
+
+W3C's [form notification guidance](https://www.w3.org/WAI/tutorials/forms/notifications/) discusses informing users about errors and successful completion. Use that guidance to brief a specific improvement. A red border alone may not explain what the visitor needs to change, while a general error far from the affected field can be difficult to interpret.
+
+Check whether an overlay, layout element or unexpected interaction obstructs a field. Wix's [form troubleshooting guide](https://support.wix.com/en/article/wix-forms-troubleshooting) includes overlapping elements among the things to inspect when visitors cannot enter information. Confirm the observed obstruction on the actual page rather than changing unrelated submission settings.
+
+## If the form rejects a legitimate entry
+
+Write down which field rejected the entry and what format the form expects. A phone field, for example, may need a specific country arrangement. Do not silently alter the visitor's information just to make the form accept it. Investigate whether the instructions and validation match the intended audience.
+
+Ask the maintainer to distinguish a front-end validation problem from a request rejected after submission. The repair could involve clearer instructions, corrected field configuration or a change in the underlying handling. An owner should not have to infer that distinction from a generic message saying something went wrong.
+
+Retest the corrected path and a deliberately incomplete path. The form should help a legitimate visitor recover without displaying success for a rejected request. Keep the exact acceptance definition in the test record so the design and developer use the same meaning.
+
+## If a confirmation appears but no email arrives
+
+Look for the submission in the system that should store it. For Wix Forms, the [official overview](https://support.wix.com/en/article/wix-forms-an-overview) describes tracking submissions from the dashboard. Other implementations may have a different record or may require the developer to explain how acceptance is logged.
+
+If the record exists, continue to the notification stage. Identify the form-specific automation, trigger and recipient. If the record does not exist, investigate the submission route and the meaning of the confirmation. Do not assume an email-delivery adjustment will repair a request that was never recorded.
+
+Check that the record belongs to the intended live site and form. A preview, duplicated form or old contact page can complicate the investigation. Retain the public URL and form identity so the team does not repair an inactive copy while the customer journey remains unchanged.
+
+## Inspect the exact notification recipient
+
+Open the relevant notification configuration with authorised access and identify the intended recipient. Compare it with the business's current enquiry process. An old staff address, a misspelling or a form connected to a different automation deserves a specific correction and retest.
+
+Wix's [troubleshooting documentation](https://support.wix.com/en/article/wix-forms-troubleshooting) states that changing the Wix account email does not automatically update form-automation recipients. That is a useful distinction when the problem follows an account change. Inspect each relevant automation instead of assuming every form now uses the new address.
+
+Ask whether the notification is meant for an individual, a shared business inbox or several people. Record the agreed arrangement and who will maintain it. Adding more recipients without deciding who responds can replace a delivery problem with duplicate or missed follow-up.
+
+## Inspect inbox handling without weakening protections
+
+Check the expected inbox and its spam or junk area using the provider's appropriate controls. Wix's guidance includes checking spam and notification settings. Preserve enough context to identify the particular test message rather than broadly searching or exporting unrelated business mail.
+
+If a message is being filtered, ask the authorised mail administrator to investigate the specific sender and route. Avoid disabling security protections across the mailbox as a quick fix. Any approved filtering adjustment should be narrow, understood and followed by another controlled test.
+
+Do not assume the absence of a notification means every real enquiry was lost. Reconcile the accepted records with the business's received messages for the relevant period. Document what can actually be established and which historical gaps remain uncertain.
+
+## If an integration is involved, test its handoff separately
+
+Identify the source event, destination record and system responsible for the transfer. A form may save correctly while a CRM or follow-up connection fails. Ask the maintainer to show the status of the specific internal test rather than presenting a generic green dashboard as proof.
+
+Check mapping as well as execution. The expected name, preferred contact route and enquiry context should arrive in the appropriate fields under the agreed data-handling arrangement. A record created with missing or misplaced information can still require operational repair.
+
+Include duplicate handling in the test plan. If a retry occurs, the team should understand whether it updates a record, creates another or requires review. Do not turn off a live integration merely to experiment unless the business has approved the interruption and the maintainer has a recovery plan.
+
+## Keep customer acknowledgement separate from staff notification
+
+Write what the customer should see or receive after an accepted request. The acknowledgement should accurately describe what happened and what to expect next. A quote request should not be described as an approved job, and an appointment request should not be described as a confirmed slot unless that is the actual process.
+
+Wix provides [guidance for automated responses](https://support.wix.com/en/article/wix-forms-creating-automated-responses-for-form-submissions). Check the current instructions for the form product you use. A customer-facing reply and an internal staff notification are separate behaviours that should be tested independently.
+
+Review the wording with the person who answers enquiries. Avoid promising a response time the team has not agreed and cannot maintain. A reliable route includes both the technical message and a practical business owner for the next action.
+
+## Test failure states as well as the normal path
+
+Prepare a small set of controlled cases: an ordinary valid request, a missing required field, an invalid format and an intentional repeat. Include any file-upload or country-specific field that is essential to the real process. Do not introduce unnecessary test categories solely to make the plan look comprehensive.
+
+For each case, state the expected outcome before testing. A rejected entry should not create the same success record as an accepted one. A repeat should be handled according to the system's agreed design. Ask the developer to explain any behaviour that differs from the documented expectation.
+
+Record what was tested and what remains untested. A successful desktop enquiry does not prove every mobile, network or integration scenario works. You can still complete a bounded repair when its limits are explicit and the remaining responsibilities are assigned.
+
+## Analytics should follow the agreed success signal
+
+Keep measurement separate from diagnosis. If analytics counts the submit-button click, it may record an attempt that the form later rejects. If it records accepted submissions, that still does not automatically establish that the business received and qualified the enquiry.
+
+Use our [GA4 lead-tracking guide](/insights/ga4-lead-tracking-small-business) to define and verify the relevant event. Keep form contents and personal details out of analytics parameters. Ask the maintainer to document which application signal produces the event and how failed or repeated attempts are handled.
+
+After the repair, reconcile the authorised test across the form record, intended recipient and measurement setup. Count the internal test as a test. Do not report it as evidence of a new prospect or commercial conversion just because an analytics event arrived.
+
+## Give the developer a useful repair brief
+
+Send the public URL, form identity, observed symptom, authorised test time, expected route and relevant screenshots. State which records exist and which notifications are missing. Remove customer details and credentials from the ordinary brief.
+
+Ask for a proposed change and a completion check before a broad rebuild. If the fault is a recipient setting, a redesigned contact page may be unnecessary. If the interface gives false success, merely changing an inbox may leave the original problem intact.
+
+Use the [website maintenance scope guide](/insights/small-business-website-maintenance-services) to agree who owns ongoing checks. Form reliability should not depend on the owner discovering a failure by chance. Assign responsibility after relevant site, account or integration changes.
+
+## Close the incident with an evidence record
+
+Record the confirmed cause where it was established, the changes made, the tests completed and any remaining uncertainty. Distinguish a working hypothesis from a verified cause. Avoid claiming every past missed sale came from the form unless the business has evidence for that conclusion.
+
+Retain the corrected routing arrangement and maintenance owner. If an address changes or a collaborator leaves, the record should make the affected notification easy to find. Include a review trigger tied to relevant changes rather than an unexplained promise that the form is permanently fixed.
+
+Where a backup contact route is appropriate, make it clear and maintainable. A published phone or email address should be one the business actually monitors. Adding an alternative route is useful only when somebody is responsible for it and the page accurately explains how to use it.
+
+## Use a change log to avoid a second incident
+
+Record the configuration affected by the repair and the kinds of later changes that should trigger a retest. A new recipient, revised form, different integration or account transfer can alter the journey even when the visible contact page looks the same. Give the relevant change an owner.
+
+Keep the retest small and purposeful. The person making the change should know which accepted record and notification to check, and the business should know how to label and exclude the internal request. This is an operational habit, not a requirement to create a large testing project for every text edit.
+
+Where several forms serve different services, maintain a concise route inventory. Identify the public page, form, destination and responsible person for each. The inventory helps avoid fixing one contact route while leaving an old campaign form connected to an inactive address.
+
+Finally, tell the enquiry team what was changed and what remains uncertain. They should understand the corrected process and where to report a new problem. A repair is easier to sustain when the people receiving requests can recognise the intended behaviour rather than relying on the developer to notice every exception.
+
+## How Brands Essential can help
+
+Bring the affected page, observed symptom and current website setup. We can discuss a focused repair scope connecting form usability, accepted records, notification routing and enquiry measurement. The first objective should be to establish what fails and verify the appropriate correction.
+
+AI can assist organising notes and drafting clear instructions, while people review the configuration and the real customer journey. A modest, well-defined repair can be more useful than replacing the whole website without a diagnosis. The plan should fit the business's needs and budget.
+
+[Contact Brands Essential](https://www.brands-essential.com/contact) to discuss website repairs, a first site or ongoing maintenance and marketing support. Share the non-sensitive evidence so the conversation can start with the specific problem.
