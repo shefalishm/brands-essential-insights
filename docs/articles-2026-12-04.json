@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-04",
+  "selectionBasis": "Editorial gaps and commercial decision relevance; no fresh private analytics or keyword-volume analysis claimed.",
+  "articles": [
+    {
+      "slug": "google-ads-vs-meta-ads-small-business",
+      "title": "Google Ads vs Meta Ads: A Small-Business Lead Generation Guide",
+      "description": "Compare Google Search campaigns and Meta lead generation around intent, budget, landing pages and enquiry quality. Build a practical first campaign plan.",
+      "section": "Marketing Strategy",
+      "keywords": [
+        "Google Ads vs Meta Ads",
+        "google ads vs meta ads small business",
+        "small business marketing"
+      ],
+      "imageAlt": "Two fictional business owners reviewing creative campaign boards in a cobalt and orange cafe",
+      "relatedSlugs": [
+        "google-ads-landing-page-local-services",
+        "improve-marketing-lead-quality",
+        "ga4-lead-tracking-small-business"
+      ],
+      "cta": {
+        "title": "Plan a practical next step for your business.",
+        "description": "Share your website, customer needs and available budget. Discuss a focused first phase with clear responsibilities and useful evidence.",
+        "label": "Discuss your project"
+      },
+      "faqs": [
+        {
+          "question": "Should a small business start with Google Ads or Meta Ads?",
+          "answer": "Start with the customer decision. Evaluate Google Search campaigns when people actively search for the service, and Meta when creative discovery and its lead-generation routes fit the offer. Check the destination, follow-up process and measurement before spending."
+        },
+        {
+          "question": "Are all Google Ads campaigns search campaigns?",
+          "answer": "No. This guide compares Google Search campaigns with Meta lead-generation routes. Google offers other campaign types with different placements and operating requirements."
+        },
+        {
+          "question": "Are Meta instant forms the same as website forms?",
+          "answer": "No. Meta documents forms completed within its platforms and routes to website forms. Compare the entire journey, including the information collected, received record and staff follow-up."
+        },
+        {
+          "question": "Which platform has cheaper leads?",
+          "answer": "There is no universal answer supported by this guide. Compare the full operating cost and the suitability of received enquiries rather than assuming a lower recorded cost per form means a lower customer acquisition cost."
+        },
+        {
+          "question": "Should I run both platforms on a small budget?",
+          "answer": "Start with a complete, manageable customer journey. Add a second channel when the first phase provides useful evidence and your team can maintain both routes without weakening follow-up."
+        },
+        {
+          "question": "What should I fix before paying for traffic?",
+          "answer": "Check that the offer is clear, the mobile destination works, enquiries are received and someone owns the response. Agree on the success definition and spending authority before launch."
+        }
+      ]
+    },
+    {
+      "slug": "google-forms-vs-tally-website-enquiries",
+      "title": "Google Forms vs Tally: Website Enquiries for Small Businesses",
+      "description": "Compare Google Forms and Tally for website enquiries, embeds, conditional questions, response handling and ownership. Includes a practical testing checklist.",
+      "section": "Marketing Tools & Tips",
+      "keywords": [
+        "Google Forms vs Tally",
+        "google forms vs tally website enquiries",
+        "small business marketing"
+      ],
+      "imageAlt": "Two fictional designers reviewing an abstract enquiry form in a lavender and yellow studio",
+      "relatedSlugs": [
+        "typeform-vs-jotform-vs-tally",
+        "website-contact-form-not-working",
+        "ga4-lead-tracking-small-business"
+      ],
+      "cta": {
+        "title": "Plan a practical next step for your business.",
+        "description": "Share your website, customer needs and available budget. Discuss a focused first phase with clear responsibilities and useful evidence.",
+        "label": "Discuss your project"
+      },
+      "faqs": [
+        {
+          "question": "Should I use Google Forms or Tally for website enquiries?",
+          "answer": "Evaluate Google Forms for a straightforward response workflow within your existing Google setup. Evaluate Tally when its embed options, presentation and logic fit the website. Test access, mobile use and response handling with the same brief."
+        },
+        {
+          "question": "Can Google Forms be embedded on a website?",
+          "answer": "Yes. Google documents embedding a published form using its embed code. Review publication and responder access settings before testing the public website journey."
+        },
+        {
+          "question": "Does Google Forms require respondents to sign in?",
+          "answer": "The answer depends on the settings. Google documents that limiting a form to one response requires sign-in. Test the actual published form with the intended public access rather than assuming all forms behave identically."
+        },
+        {
+          "question": "Is Tally free for website forms?",
+          "answer": "Tally describes unlimited forms and submissions within its fair-use guidelines. Some capabilities, including branding removal and custom domains, are part of paid offerings. Verify the current requirements for your exact form."
+        },
+        {
+          "question": "Does Google Forms support conditional questions?",
+          "answer": "Google documents routing respondents to sections based on multiple-choice or dropdown answers. Compare that specific behaviour with the conditional workflow your enquiry form needs."
+        },
+        {
+          "question": "Does a notification email prove the whole form works?",
+          "answer": "A notification is one stage. Check visitor feedback, accepted response storage, the recipient route and business follow-up separately. Use an authorised internal test and exclude it from sales reporting."
+        }
+      ],
+      "toolCategory": "forms-lead-capture"
+    },
+    {
+      "slug": "hubspot-vs-brevo-small-business",
+      "title": "HubSpot vs Brevo: CRM and Marketing for a Small Team",
+      "description": "Compare HubSpot and Brevo for a small-team CRM and marketing workflow. Check contact billing, deal limits, ownership and the total operating commitment.",
+      "section": "Marketing Tools & Tips",
+      "keywords": [
+        "HubSpot vs Brevo",
+        "hubspot vs brevo small business",
+        "small business marketing"
+      ],
+      "imageAlt": "Two fictional colleagues organising contact cards at a mint and burgundy workspace",
+      "relatedSlugs": [
+        "hubspot-vs-pipedrive-vs-zoho-crm",
+        "ga4-lead-tracking-small-business",
+        "website-ownership-handover-checklist"
+      ],
+      "cta": {
+        "title": "Plan a practical next step for your business.",
+        "description": "Share your website, customer needs and available budget. Discuss a focused first phase with clear responsibilities and useful evidence.",
+        "label": "Discuss your project"
+      },
+      "faqs": [
+        {
+          "question": "Should a small business choose HubSpot or Brevo?",
+          "answer": "Choose around the work the team must maintain. Compare the same contact, deal, follow-up and marketing workflow in each product, then check the specific products, editions and limits needed. This guide does not establish a universal winner."
+        },
+        {
+          "question": "Does HubSpot free CRM include every marketing feature?",
+          "answer": "No. HubSpot offers different products and editions. Verify the required marketing capabilities and their billing conditions separately from the availability of the CRM."
+        },
+        {
+          "question": "What limits does Brevo document for its Free plan?",
+          "answer": "As checked on December 4, 2026, Brevo documents 300 email sends per day, one user, 50 open deals and one pipeline. Recheck the official plan documentation before committing because limits can change."
+        },
+        {
+          "question": "Why do HubSpot marketing contacts matter to cost?",
+          "answer": "HubSpot documents that marketing-contact tiers affect relevant Marketing Hub subscriptions. Exceeding the tier can trigger an upgrade, and later reducing the count does not automatically reduce the tier during the term. Review the account-specific terms."
+        },
+        {
+          "question": "Should we migrate every old contact into a new CRM?",
+          "answer": "First review purpose, record quality, permissions and the fields the team actually needs. Use a controlled sample migration and reconciliation before moving the full dataset."
+        },
+        {
+          "question": "What should a CRM comparison trial include?",
+          "answer": "Trace an authorised sample enquiry through assignment, follow-up, deal progress and reporting. Verify access, connected forms and export requirements. Record untested steps rather than assuming a demonstration proves the complete process."
+        }
+      ],
+      "toolCategory": "crm"
+    },
+    {
+      "slug": "should-you-put-prices-on-your-website",
+      "title": "Should You Put Prices on Your Website? A Service-Business Guide",
+      "description": "Decide between fixed prices, starting prices, ranges and a quote-led website. Explain scope, exclusions and ongoing costs without misleading buyers.",
+      "section": "Website Development",
+      "keywords": [
+        "Should You Put Prices on Your Website? A Service-Business Guide",
+        "should you put prices on your website",
+        "small business marketing"
+      ],
+      "imageAlt": "Two fictional designers reviewing service scope materials beside a saffron bench",
+      "relatedSlugs": [
+        "website-project-planner",
+        "homepage-conversion-checklist",
+        "website-message-audit"
+      ],
+      "cta": {
+        "title": "Plan a practical next step for your business.",
+        "description": "Share your website, customer needs and available budget. Discuss a focused first phase with clear responsibilities and useful evidence.",
+        "label": "Discuss your project"
+      },
+      "faqs": [
+        {
+          "question": "Should a service business put prices on its website?",
+          "answer": "Publish the level of pricing detail you can explain accurately. A defined service may suit a fixed price, while variable work may need a starting price, a useful range or a clear quote process. Explain scope and conditions alongside the number."
+        },
+        {
+          "question": "When is a starting price useful?",
+          "answer": "Use a starting price when the minimum package is a real, defined offer. State what it includes, the conditions that change the price and any separate or recurring costs."
+        },
+        {
+          "question": "Is a price range better than a fixed price?",
+          "answer": "A range can help when identifiable scope choices change the work. Explain those choices and how a prospect receives a final quote. An unexplained range may leave the buyer with the same uncertainty."
+        },
+        {
+          "question": "What should a quote-led service page explain?",
+          "answer": "Describe who the service fits, the likely scope decisions, the information needed for a quote, the next step and who responds. Avoid using a contact form as the only explanation of the service."
+        },
+        {
+          "question": "Does publishing prices guarantee more enquiries?",
+          "answer": "No. This guide does not establish a conversion uplift. Measure suitable received enquiries and commercial progress alongside the page change, and account for traffic and operating differences."
+        },
+        {
+          "question": "Will Google always use my meta description?",
+          "answer": "No. Google says snippets are generated primarily from page content and may use the meta description. Keep the visible scope and pricing explanation accurate because the displayed snippet can vary."
+        }
+      ]
+    },
+    {
+      "slug": "google-impressions-no-clicks",
+      "title": "Google Impressions but No Clicks? A Search Console Diagnostic Guide",
+      "description": "Diagnose Search Console impressions without clicks using page, query, position and intent evidence. Prioritise useful changes without unsupported CTR promises.",
+      "section": "SEO & AEO",
+      "keywords": [
+        "Google Impressions but No Clicks? A Search Console Diagnostic Guide",
+        "google impressions no clicks",
+        "small business marketing"
+      ],
+      "imageAlt": "Two fictional analysts examining abstract charts in an ultramarine and coral studio",
+      "relatedSlugs": [
+        "internal-linking-for-small-business",
+        "how-to-get-website-indexed-by-google",
+        "track-ai-search-citations"
+      ],
+      "cta": {
+        "title": "Plan a practical next step for your business.",
+        "description": "Share your website, customer needs and available budget. Discuss a focused first phase with clear responsibilities and useful evidence.",
+        "label": "Discuss your project"
+      },
+      "faqs": [
+        {
+          "question": "Why does my website have Google impressions but no clicks?",
+          "answer": "Possible explanations include limited visibility, a mismatch between the query and page, an unclear search presentation or a small sample. Scope the correct Search Console report and inspect page and query evidence before choosing a fix."
+        },
+        {
+          "question": "What is CTR in Google Search Console?",
+          "answer": "CTR is clicks divided by impressions. Interpret it within the selected property, report, dates and filters rather than comparing unexplained site-wide percentages."
+        },
+        {
+          "question": "Does average position show one fixed ranking?",
+          "answer": "No. Search Console position is an aggregated measure whose interpretation depends on the report and result context. It is not a guarantee that every searcher saw the same ranking."
+        },
+        {
+          "question": "Should I rewrite every title when CTR is low?",
+          "answer": "No. First check which pages and queries explain the pattern and whether the page serves the intended decision. Make a justified change, preserve the previous version and define how it will be reviewed."
+        },
+        {
+          "question": "Does changing a title guarantee Google will display it?",
+          "answer": "No. Google automatically generates title links from several sources. Accurate titles and visible headings can help explain the page, but the exact displayed wording is not guaranteed."
+        },
+        {
+          "question": "Are impressions proof that the current page is indexed?",
+          "answer": "Historical impressions describe earlier activity within the report period. Inspect the current URL status separately when present indexing or delivery is the question."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "slug": "google-ads-vs-meta-ads-small-business",
+      "original": "/Users/shefalisharma/.codex/generated_images/01a0676b-77db-7bb1-aa19-84fe7c14b563/exec-8ba7f95d-415d-4ebc-8c2b-41cdf17cb7eb.png",
+      "destination": "/Users/shefalisharma/Documents/Codex/2026-09-03/referenced-chatgpt-conversation-this-is-an/brands-essential-insights/public/images/articles/google-ads-vs-meta-ads-small-business.webp",
+      "format": "webp",
+      "width": 1250,
+      "height": 833,
+      "channels": 3,
+      "premultiplied": false,
+      "hasAlpha": false,
+      "size": 161936
+    },
+    {
+      "slug": "google-forms-vs-tally-website-enquiries",
+      "original": "/Users/shefalisharma/.codex/generated_images/01a0676b-77db-7bb1-aa19-84fe7c14b563/exec-9872237b-d30c-47c0-969c-71e06d4a356b.png",
+      "destination": "/Users/shefalisharma/Documents/Codex/2026-09-03/referenced-chatgpt-conversation-this-is-an/brands-essential-insights/public/images/articles/google-forms-vs-tally-website-enquiries.webp",
+      "format": "webp",
+      "width": 1250,
+      "height": 833,
+      "channels": 3,
+      "premultiplied": false,
+      "hasAlpha": false,
+      "size": 113258
+    },
+    {
+      "slug": "hubspot-vs-brevo-small-business",
+      "original": "/Users/shefalisharma/.codex/generated_images/01a0676b-77db-7bb1-aa19-84fe7c14b563/exec-684aa072-71b1-4045-9546-adab9316123b.png",
+      "destination": "/Users/shefalisharma/Documents/Codex/2026-09-03/referenced-chatgpt-conversation-this-is-an/brands-essential-insights/public/images/articles/hubspot-vs-brevo-small-business.webp",
+      "format": "webp",
+      "width": 1250,
+      "height": 833,
+      "channels": 3,
+      "premultiplied": false,
+      "hasAlpha": false,
+      "size": 79562
+    },
+    {
+      "slug": "should-you-put-prices-on-your-website",
+      "original": "/Users/shefalisharma/.codex/generated_images/01a0676b-77db-7bb1-aa19-84fe7c14b563/exec-8276dde4-e220-43f7-a01d-7ce508712f6f.png",
+      "destination": "/Users/shefalisharma/Documents/Codex/2026-09-03/referenced-chatgpt-conversation-this-is-an/brands-essential-insights/public/images/articles/should-you-put-prices-on-your-website.webp",
+      "format": "webp",
+      "width": 1250,
+      "height": 833,
+      "channels": 3,
+      "premultiplied": false,
+      "hasAlpha": false,
+      "size": 163282
+    },
+    {
+      "slug": "google-impressions-no-clicks",
+      "original": "/Users/shefalisharma/.codex/generated_images/01a0676b-77db-7bb1-aa19-84fe7c14b563/exec-1866696c-8efe-4db5-b1e8-ec8be72569a2.png",
+      "destination": "/Users/shefalisharma/Documents/Codex/2026-09-03/referenced-chatgpt-conversation-this-is-an/brands-essential-insights/public/images/articles/google-impressions-no-clicks.webp",
+      "format": "webp",
+      "width": 1250,
+      "height": 833,
+      "channels": 3,
+      "premultiplied": false,
+      "hasAlpha": false,
+      "size": 99964
+    }
+  ],
+  "sourceUrls": [
+    "https://business-auth.facebook.com/business/ads/ad-objectives/lead-generation/lead-ads-with-forms?locale=en_GB",
+    "https://developers.google.com/search/docs/appearance/snippet",
+    "https://developers.google.com/search/docs/appearance/title-link",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "https://en-gb.facebook.com/business/ads/ad-objectives/lead-generation",
+    "https://help.brevo.com/hc/en-us/articles/208580669-FAQs-What-are-the-limits-of-the-Free-plan",
+    "https://knowledge.hubspot.com/account/understand-marketing-contacts-billing",
+    "https://support.google.com/docs/answer/139706?hl=en",
+    "https://support.google.com/docs/answer/141062?hl=en",
+    "https://support.google.com/docs/answer/2839588?hl=en",
+    "https://support.google.com/google-ads/answer/9510373?hl=en",
+    "https://support.google.com/webmasters/answer/10268906",
+    "https://support.google.com/webmasters/answer/17010961",
+    "https://support.google.com/webmasters/answer/17011364?hl=en-GE",
+    "https://support.google.com/webmasters/answer/7042828?hl=en",
+    "https://tally.so/help/conditional-form-logic",
+    "https://tally.so/help/embed-your-form",
+    "https://tally.so/pricing",
+    "https://www.brands-essential.com/contact",
+    "https://www.hubspot.com/pricing/marketing",
+    "https://www.hubspot.com/products/crm",
+    "https://www.w3.org/WAI/tutorials/forms/notifications/",
+    "https://www.w3.org/WAI/tutorials/tables/"
+  ]
+}
