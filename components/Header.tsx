@@ -22,7 +22,7 @@ export function Header() {
           <a href={`${site.wixUrl}/contact`}>Contact</a>
           {!isOffer && <Link href="/library">Search</Link>}
         </nav>
-        <a className="header-cta" href={isOffer ? "#lets-talk" : `${site.wixUrl}/contact`}>{isOffer ? "Let’s talk" : <>Start a project <span aria-hidden="true">↗</span></>}</a>
+        <a className={`header-cta${isOffer ? " offer-header-cta" : ""}`} href={isOffer ? "#lets-talk" : `${site.wixUrl}/contact`}>{isOffer ? "Let’s talk" : <>Start a project <span aria-hidden="true">↗</span></>}</a>
       </div>
       {!isOffer && <div className="insights-nav-wrap">
         <details key={pathname} className="mobile-categories shell"><summary>Browse Insights categories</summary><nav aria-label="Mobile Insights categories"><Link href="/website-development">Website Development</Link><Link href="/seo-aeo">SEO &amp; AEO</Link><Link href="/content-social-media">Content &amp; Social Media</Link><Link href="/marketing-strategy">Marketing Strategy</Link><Link href="/marketing-tools">Tools &amp; Tips</Link><Link href="/library">Search all articles</Link></nav></details>
