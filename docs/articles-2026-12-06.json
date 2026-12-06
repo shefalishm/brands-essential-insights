@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-06",
+  "selectionBasis": "Commercial decision gaps in the existing 132-article library, informed by the historical November 22 review. No fresh keyword-volume or private analytics analysis claimed.",
+  "articles": [
+    {
+      "slug": "small-business-website-design-under-1000",
+      "title": "Small Business Website Design Under $1,000: What to Include",
+      "description": "Plan an affordable first website with clear scope, recurring costs, content, enquiry checks and ownership. Brands Essential website projects start at US$999.",
+      "section": "Website Development",
+      "keywords": [
+        "small business website design under 1000",
+        "affordable website design",
+        "999 dollar website"
+      ],
+      "relatedSlugs": [
+        "website-project-planner",
+        "website-ownership-handover-checklist",
+        "one-page-vs-multipage-website"
+      ],
+      "imageAlt": "A fictional bakery owner and designer reviewing website layout cards in a colourful bakery",
+      "cta": {
+        "title": "Scope a first website around your needs.",
+        "description": "Share your offer, existing materials and budget. Website projects start at US$999, with deliverables and recurring costs confirmed in your proposal.",
+        "label": "Discuss your first website"
+      },
+      "faqs": [
+        {
+          "question": "Can a small business get a website for under $1,000?",
+          "answer": "A narrowly scoped first website can be practical at that build budget. Confirm the customer task, content responsibilities, enquiry route and handover. Separate the build fee from domain, platform, applications and other ongoing costs."
+        },
+        {
+          "question": "How much do Brands Essential website projects start at?",
+          "answer": "Website projects start at US$999. The actual deliverables, exclusions, recurring arrangements and final quote depend on your requirements. The starting price does not include every feature discussed in this guide."
+        },
+        {
+          "question": "Does an affordable website include SEO?",
+          "answer": "Ask for specific launch deliverables such as descriptive metadata, useful page structure and discovery checks. Initial setup and ongoing search improvement are different work. Neither establishes a guaranteed ranking or enquiry result."
+        },
+        {
+          "question": "Should I supply the website copy myself?",
+          "answer": "Supplying accurate, organised and approved material can reduce content production work. If you need research or writing, include it explicitly in the scope rather than assuming a build-only fee covers it."
+        },
+        {
+          "question": "What should I test before accepting a small website?",
+          "answer": "Check the published mobile journey, navigation, form feedback, received test request and an ordinary owner edit. Keep internal test records separate from real sales enquiries."
+        },
+        {
+          "question": "Who should own my website accounts?",
+          "answer": "The business should understand and control the relevant ownership arrangements for its domain, platform, hosting and integrations. Use appropriate access roles and document renewal and handover responsibilities."
+        }
+      ]
+    },
+    {
+      "slug": "wix-seo-services-small-business",
+      "title": "Wix SEO Services for Small Businesses: What to Buy First",
+      "description": "Choose Wix SEO support around useful service pages, discovery, metadata and received enquiries. Includes a buying checklist and a practical first-month review.",
+      "section": "SEO & AEO",
+      "keywords": [
+        "Wix SEO services",
+        "Wix SEO small business",
+        "Wix SEO support"
+      ],
+      "relatedSlugs": [
+        "seo-services-for-small-businesses",
+        "google-impressions-no-clicks",
+        "website-contact-form-not-working"
+      ],
+      "imageAlt": "A fictional furniture maker and strategist reviewing a tablet in a lime and plum workshop",
+      "cta": {
+        "title": "Improve the Wix pages that matter first.",
+        "description": "Share your website, priority service and enquiry process. Discuss a focused review and practical implementation plan within your budget.",
+        "label": "Discuss Wix SEO support"
+      },
+      "faqs": [
+        {
+          "question": "What should Wix SEO services include?",
+          "answer": "Start with relevant customer searches, page discovery, useful service explanations, specific metadata changes and the enquiry route. Ask for evidence behind each priority and a defined implementation scope."
+        },
+        {
+          "question": "Does completing the Wix SEO Checklist guarantee rankings?",
+          "answer": "No. Checklist completion documents setup tasks, not a search or sales result. Content usefulness, discovery and the customer journey need their own review."
+        },
+        {
+          "question": "What does Wix require for its Search Console connection route?",
+          "answer": "The Wix SEO Setup Checklist documentation checked on December 6, 2026 specifies a Premium plan and a connected domain for its Google Search Console connection. Confirm the current account and documentation before implementation."
+        },
+        {
+          "question": "Should I change all my Wix URLs for SEO?",
+          "answer": "Only change an address when there is a justified need and an implementation plan. Review existing routes, relevant redirects and internal links, then verify the public result."
+        },
+        {
+          "question": "Can a Wix site appear in AI-assisted search?",
+          "answer": "Evaluate the relevant platform requirements and the quality of the published information. Useful answers and established search foundations matter; this guide does not promise a citation or special eligibility from one setting."
+        },
+        {
+          "question": "How should I compare Wix SEO proposals?",
+          "answer": "Compare the same priority pages and work: diagnosis, implementation, content, reporting and ongoing responsibility. Separate service fees, subscriptions and advertising spend rather than judging headline prices alone."
+        }
+      ]
+    },
+    {
+      "slug": "unfinished-website-takeover",
+      "title": "Unfinished Website? A Developer Takeover and Rescue Checklist",
+      "description": "Plan a website takeover with access checks, source review, retained work, enquiry tests and a controlled launch. Decide whether to finish, repair or rebuild.",
+      "section": "Website Development",
+      "keywords": [
+        "unfinished website takeover",
+        "website rescue service",
+        "finish unfinished website"
+      ],
+      "relatedSlugs": [
+        "website-ownership-handover-checklist",
+        "seo-website-migration-checklist",
+        "website-project-planner"
+      ],
+      "imageAlt": "Two fictional colleagues organising incomplete website layouts in a terracotta and blue loft",
+      "cta": {
+        "title": "Find a practical path to a finished website.",
+        "description": "Share the current address, available project materials and access status. Discuss a bounded assessment before committing to repair or rebuild work.",
+        "label": "Discuss your unfinished website"
+      },
+      "faqs": [
+        {
+          "question": "Can another developer finish my unfinished website?",
+          "answer": "Often, after reviewing authorised access, source materials, content, integrations and the current brief. A bounded assessment should identify what can be retained, repaired or replaced before promising completion."
+        },
+        {
+          "question": "Should an unfinished website always be rebuilt?",
+          "answer": "No. Compare the actual constraints, reusable work and customer requirements. A rebuild recommendation should explain why the existing implementation cannot responsibly support the agreed needs."
+        },
+        {
+          "question": "What should I give the incoming developer?",
+          "answer": "Provide the approved brief, authorised account access, delivered source or platform material, content and relevant delivery records. Preserve original copies and keep credentials out of ordinary project documents."
+        },
+        {
+          "question": "Can a new supplier use all files from the previous project?",
+          "answer": "Availability is not proof of permission. Review relevant ownership and licensing arrangements, and resolve disputed rights with the authorised parties before republishing affected material."
+        },
+        {
+          "question": "How do we protect existing search routes during a takeover?",
+          "answer": "Inventory public URLs and preserve useful routes where possible. When addresses change, plan relevant destinations, redirects, internal links and live verification."
+        },
+        {
+          "question": "What does a completed takeover include?",
+          "answer": "Agree customer-task acceptance checks, an operable enquiry route, owner access, recurring-service responsibilities and a documented support boundary. Distinguish tested functions from unresolved work."
+        }
+      ]
+    },
+    {
+      "slug": "marketing-agency-vs-freelancer-small-business",
+      "title": "Marketing Agency vs Freelancer: A Small-Business Buying Guide",
+      "description": "Compare agencies and freelancers using scope, coordination, owner time, AI review, reporting and handover. Choose a practical first phase for your budget.",
+      "section": "Marketing Strategy",
+      "keywords": [
+        "marketing agency vs freelancer",
+        "small business marketing help",
+        "hire marketing agency"
+      ],
+      "relatedSlugs": [
+        "from-fragmented-to-focused",
+        "improve-marketing-lead-quality",
+        "website-ownership-handover-checklist"
+      ],
+      "imageAlt": "A fictional owner and consultant discussing project folders at a sculptural lavender desk",
+      "cta": {
+        "title": "Buy the marketing support your business needs.",
+        "description": "Bring the work you need, your current setup and budget. Discuss a defined first phase with clear client and delivery responsibilities.",
+        "label": "Discuss your marketing priorities"
+      },
+      "faqs": [
+        {
+          "question": "Should a small business hire an agency or a freelancer?",
+          "answer": "Choose around scope and responsibility. A specialist can fit a defined task when surrounding decisions are managed. A coordinated team can help when several disciplines and handoffs need one delivery process. Evaluate the actual supplier."
+        },
+        {
+          "question": "Is a freelancer always cheaper than an agency?",
+          "answer": "A universal claim ignores differences in scope and client coordination. Compare equivalent deliverables, owner time, recurring costs and the work excluded from each proposal."
+        },
+        {
+          "question": "What should I ask about an agency team?",
+          "answer": "Ask who performs each discipline, who coordinates the customer journey, who handles day-to-day decisions and how absence or subcontracting is managed where relevant."
+        },
+        {
+          "question": "How should a supplier use AI?",
+          "answer": "Ask which tasks AI supports, who verifies claims and how client information is handled. AI-assisted production does not remove research, approval, implementation or accountability."
+        },
+        {
+          "question": "Can I combine an agency and a freelancer?",
+          "answer": "Yes, if the operating model is clear. Assign the brief, factual review, implementation, approval and publication responsibilities and maintain one final version."
+        },
+        {
+          "question": "What should a marketing pilot demonstrate?",
+          "answer": "Use one agreed deliverable to assess accuracy, usability and the working process. Record what was demonstrated and what remains untested; a small pilot does not establish every future capability."
+        }
+      ]
+    },
+    {
+      "slug": "one-page-vs-multipage-website",
+      "title": "One-Page vs Multipage Website: Which Fits Your Small Business?",
+      "description": "Choose website structure around services, customer tasks, navigation, SEO, campaigns and maintenance. Includes a practical architecture decision matrix.",
+      "section": "Website Development",
+      "keywords": [
+        "one page vs multipage website",
+        "small business website structure",
+        "one page website SEO"
+      ],
+      "relatedSlugs": [
+        "carrd-vs-wix-small-business",
+        "service-pages-vs-blog-posts",
+        "small-business-website-design-under-1000"
+      ],
+      "imageAlt": "A fictional florist and designer comparing website page cards in a vivid floral studio",
+      "cta": {
+        "title": "Choose a website structure that fits your offer.",
+        "description": "Share your services, customer questions and content. Discuss a manageable first release and a clear plan for later growth.",
+        "label": "Plan your website structure"
+      },
+      "faqs": [
+        {
+          "question": "Is a one-page or multipage website better?",
+          "answer": "Use a compact page for one coherent offer and customer journey. Consider separate destinations when different services, audiences or tasks need distinct explanations. Page count alone does not establish quality or results."
+        },
+        {
+          "question": "Is a one-page website always cheaper?",
+          "answer": "No. A long page can require substantial content, design and testing. Compare equivalent work, integrations, ownership and recurring costs in the actual proposals."
+        },
+        {
+          "question": "Are section links the same as separate pages?",
+          "answer": "A document fragment can link to a section within a page. A separate page has a different destination structure. Test the published navigation and how it supports sharing and direct arrival."
+        },
+        {
+          "question": "Does a multipage site automatically rank better?",
+          "answer": "No. Focused pages can serve distinct needs when their content is useful. Extra destinations without meaningful purpose do not establish a ranking advantage."
+        },
+        {
+          "question": "Can I expand a one-page website later?",
+          "answer": "Plan expansion around a new customer decision, such as a separate service or maintained resource. Keep assets organised and handle any changed URLs through a controlled route and redirect plan."
+        },
+        {
+          "question": "What should mobile architecture testing include?",
+          "answer": "Open navigation, find the relevant service explanation and complete an authorised enquiry test. Inspect section destinations, sticky controls, readability and transitions on the published site."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a",
+    "https://developers.google.com/search/docs/appearance/snippet",
+    "https://developers.google.com/search/docs/appearance/title-link",
+    "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+    "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+    "https://support.google.com/analytics/answer/9267735",
+    "https://support.wix.com/en/article/customizing-your-pages-seo-settings-in-the-seo-panel",
+    "https://support.wix.com/en/article/wix-seo-setup-checklist-creating-your-seo-checklist",
+    "https://www.brands-essential.com/contact",
+    "https://www.w3.org/WAI/tutorials/forms/",
+    "https://www.w3.org/WAI/tutorials/page-structure/"
+  ],
+  "images": [
+    {
+      "slug": "small-business-website-design-under-1000",
+      "original": "/Users/shefalisharma/.codex/generated_images/01a0676b-77db-7bb1-aa19-84fe7c14b563/exec-4c57b3e0-3801-4ea9-ad15-4e18d25b6bbf.png",
+      "destination": "/Users/shefalisharma/Documents/Codex/2026-09-03/referenced-chatgpt-conversation-this-is-an/brands-essential-insights/public/images/articles/small-business-website-design-under-1000.webp",
+      "format": "webp",
+      "width": 1250,
+      "height": 833,
+      "channels": 3,
+      "premultiplied": false,
+      "hasAlpha": false,
+      "size": 146564
+    },
+    {
+      "slug": "wix-seo-services-small-business",
+      "original": "/Users/shefalisharma/.codex/generated_images/01a0676b-77db-7bb1-aa19-84fe7c14b563/exec-4a1b248b-1355-4a4f-84db-350deb3d9dbf.png",
+      "destination": "/Users/shefalisharma/Documents/Codex/2026-09-03/referenced-chatgpt-conversation-this-is-an/brands-essential-insights/public/images/articles/wix-seo-services-small-business.webp",
+      "format": "webp",
+      "width": 1250,
+      "height": 833,
+      "channels": 3,
+      "premultiplied": false,
+      "hasAlpha": false,
+      "size": 126104
+    },
+    {
+      "slug": "unfinished-website-takeover",
+      "original": "/Users/shefalisharma/.codex/generated_images/01a0676b-77db-7bb1-aa19-84fe7c14b563/exec-d4d23fc7-cece-4f80-aa09-693c59207f01.png",
+      "destination": "/Users/shefalisharma/Documents/Codex/2026-09-03/referenced-chatgpt-conversation-this-is-an/brands-essential-insights/public/images/articles/unfinished-website-takeover.webp",
+      "format": "webp",
+      "width": 1250,
+      "height": 833,
+      "channels": 3,
+      "premultiplied": false,
+      "hasAlpha": false,
+      "size": 104798
+    },
+    {
+      "slug": "marketing-agency-vs-freelancer-small-business",
+      "original": "/Users/shefalisharma/.codex/generated_images/01a0676b-77db-7bb1-aa19-84fe7c14b563/exec-6f9a1d15-9463-41f1-b89d-e626984db073.png",
+      "destination": "/Users/shefalisharma/Documents/Codex/2026-09-03/referenced-chatgpt-conversation-this-is-an/brands-essential-insights/public/images/articles/marketing-agency-vs-freelancer-small-business.webp",
+      "format": "webp",
+      "width": 1250,
+      "height": 833,
+      "channels": 3,
+      "premultiplied": false,
+      "hasAlpha": false,
+      "size": 107310
+    },
+    {
+      "slug": "one-page-vs-multipage-website",
+      "original": "/Users/shefalisharma/.codex/generated_images/01a0676b-77db-7bb1-aa19-84fe7c14b563/exec-93a5ef97-0d97-450f-860c-90f682324377.png",
+      "destination": "/Users/shefalisharma/Documents/Codex/2026-09-03/referenced-chatgpt-conversation-this-is-an/brands-essential-insights/public/images/articles/one-page-vs-multipage-website.webp",
+      "format": "webp",
+      "width": 1250,
+      "height": 833,
+      "channels": 3,
+      "premultiplied": false,
+      "hasAlpha": false,
+      "size": 107840
+    }
+  ]
+}
