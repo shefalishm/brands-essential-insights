@@ -3,7 +3,7 @@
 import Script from "next/script";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { analyticsReferrer, analyticsStorageKey, analyticsUrl, isAnalyticsHost, measurementId } from "@/lib/analytics";
+import { analyticsReferrer, analyticsStorageKey, analyticsUrl, isAnalyticsHost, marketingLinkEvent, measurementId } from "@/lib/analytics";
 
 type Choice = "accepted" | "declined";
 type AnalyticsWindow = Window & {
@@ -70,8 +70,9 @@ export function AnalyticsConsent() {
       const anchor = event.target instanceof Element ? event.target.closest("a") : null;
       if (!anchor) return;
       const url = new URL(anchor.href);
-      if (url.hostname === "www.brands-essential.com" && url.pathname.replace(/\/$/, "") === "/contact") {
-        target.gtag?.("event", "contact_click", {
+      const eventName = marketingLinkEvent(url.href);
+      if (eventName) {
+        target.gtag?.("event", eventName, {
           send_to: measurementId, site_area: "insights", page_path: pathname,
           page_location: pageLocation, page_referrer: pageReferrer,
           link_url: url.origin + url.pathname,

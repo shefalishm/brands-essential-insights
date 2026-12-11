@@ -5,6 +5,19 @@ export function isAnalyticsHost(hostname: string) {
   return hostname === "insights.brands-essential.com";
 }
 
+export function marketingLinkEvent(value: string) {
+  try {
+    const url = new URL(value);
+    if (url.protocol !== "https:") return null;
+    const pathname = url.pathname.replace(/\/$/, "");
+    if (url.hostname === "insights.brands-essential.com" && pathname === "/new-year-marketing-2027") return "marketing_offer_click";
+    if (url.hostname === "www.brands-essential.com" && pathname === "/contact") return "contact_click";
+    return null;
+  } catch {
+    return null;
+  }
+}
+
 // Campaign names must be nonpersonal slugs. Never forward arbitrary query data.
 const campaignKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_id", "utm_content", "utm_term", "utm_source_platform"] as const;
 const campaignSlug = /^[a-zA-Z0-9][a-zA-Z0-9._~-]{0,99}$/;

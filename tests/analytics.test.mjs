@@ -1,6 +1,13 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { analyticsReferrer, analyticsUrl, isAnalyticsHost } from "../lib/analytics.ts";
+import { analyticsReferrer, analyticsUrl, isAnalyticsHost, marketingLinkEvent } from "../lib/analytics.ts";
+
+test("marketing funnel distinguishes offer visits from contact clicks without counting them as leads", () => {
+  assert.equal(marketingLinkEvent("https://insights.brands-essential.com/new-year-marketing-2027"), "marketing_offer_click");
+  assert.equal(marketingLinkEvent("https://insights.brands-essential.com/new-year-marketing-2027/#lets-talk"), "marketing_offer_click");
+  assert.equal(marketingLinkEvent("https://www.brands-essential.com/contact?utm_source=insights"), "contact_click");
+  for (const url of ["invalid", "https://example.com/contact", "https://insights.brands-essential.com/new-year-marketing-2027-other", "https://www.brands-essential.com.example.com/contact", "http://www.brands-essential.com/contact", "mailto:varsha@brands-essential.com"]) assert.equal(marketingLinkEvent(url), null);
+});
 
 test("development and preview traffic cannot enter production analytics", () => {
   assert.equal(isAnalyticsHost("insights.brands-essential.com"), true);
