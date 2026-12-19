@@ -21,7 +21,7 @@ export type Article = {
   image: string;
   imageAlt: string;
   relatedSlugs?: string[];
-  cta?: { title: string; description: string; label: string };
+  cta?: { title: string; description: string; label: string; href?: string };
   faqs?: { question: string; answer: string }[];
   body: string;
 };
